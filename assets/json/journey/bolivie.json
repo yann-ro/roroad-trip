@@ -35,6 +35,49 @@
             "es": ""
         },
         "transport": "bus",
-        "distance": 0
+        "distance": 852
+    },
+    {
+        "name": {
+            "fr": "Santa Cruz de la Sierra 🇧🇴",
+            "en": "Santa Cruz de la Sierra 🇧🇴",
+            "es": "Santa Cruz de la Sierra 🇧🇴"
+        },
+        "coords": [
+            -17.82388420025898,
+            -63.12490144279928
+        ],
+        "image": "assets/images/bolivie/",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "transport": "bus",
+        "distance": 645
+    },
+    {
+        "name": {
+            "fr": "Puerto Quijarro 🇧🇴",
+            "en": "Puerto Quijarro 🇧🇴",
+            "es": "Puerto Quijarro 🇧🇴"
+        },
+        "coords": [
+            -19.00434338784886,
+            -57.71684678330418
+        ],
+        "image": "assets/images/bolivie/",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "transport": "bus",
+        "transport_description": {
+            "fr": "1400km, direction le Brésil pour la dernière étape !!",
+            "en": "1,400 km, heading to Brazil for the final leg!!",
+            "es": "¡1400 km, rumbo a Brasil para la última etapa!"
+        },
+        "distance": 1415
     }
 ]

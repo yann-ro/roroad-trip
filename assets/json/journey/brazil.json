@@ -1,0 +1,45 @@
+[
+    {
+        "name": {
+            "fr": "São Paulo 🇧🇷",
+            "en": "São Paulo 🇧🇷",
+            "es": "São Paulo 🇧🇷"
+        },
+        "coords": [
+            -23.533185753177076,
+            -46.62667274402005
+        ],
+        "image": "assets/images/brazil/",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "transport": "bus",
+        "transport_description": {
+            "fr": "2000km de bus 39h. Certain font de l'ultra trail, moi je fais de l'ultra bus, à chacun son everest. Au passage j'ai vu de très bon films ! Happy Yann :)",
+            "en": "2,000 km by bus, 39 hours. Some people do ultra-trail running, I do ultra-bussing—to each their own Everest. By the way, I watched some really good movies! Happy Yann :)",
+            "es": "2000 km en autobús, 39 horas. Algunos hacen ultra trail, yo hago ultra bus; cada quien tiene su propio Everest. ¡Por cierto, vi muy buenas películas! Happy Yann :)"
+        },
+        "distance": 2050
+    },
+    {
+        "name": {
+            "fr": "Salvador 🇧🇷",
+            "en": "Salvador 🇧🇷",
+            "es": "Salvador 🇧🇷"
+        },
+        "coords": [
+            -12.986524860621891,
+            -38.44525717528903
+        ],
+        "image": "assets/images/brazil/",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "transport": "bus",
+        "distance": 582
+    }
+]

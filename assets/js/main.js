@@ -33,6 +33,7 @@ journey.load([
     "assets/json/journey/equateur.json",
     "assets/json/journey/peru.json",
     "assets/json/journey/bolivie.json",
+    "assets/json/journey/brazil.json",
 ]);
 
 const myTrek = new GpxManager(myMap.map);
