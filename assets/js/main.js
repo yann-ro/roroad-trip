@@ -50,6 +50,8 @@ myTrek.load([
     'assets/gpx/trek/iliniza-norte.gpx',
     'assets/gpx/trek/cajeras.gpx',
     'assets/gpx/trek/laguna-llaca.gpx',
+    'assets/gpx/trek/pico-austria.gpx',
+    'assets/gpx/trek/huayna-potosi.gpx',
 ],);
 
 const myPara = new GpxManager(myMap.map);
@@ -71,6 +73,8 @@ myKite.load(
         'assets/gpx/kite/ikarus.gpx',
         'assets/gpx/kite/mancora.gpx',
         'assets/gpx/kite/mancora-upwind.gpx',
+        'assets/gpx/kite/cumbuco-1.gpx',
+        'assets/gpx/kite/cumbuco-2.gpx',
     ],
     {
         color: '#29dff0',

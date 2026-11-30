@@ -9,7 +9,7 @@
             -23.533185753177076,
             -46.62667274402005
         ],
-        "image": "assets/images/brazil/",
+        "image": "assets/images/brazil/sao-paulo.jpeg",
         "description": {
             "fr": "",
             "en": "",
@@ -17,9 +17,9 @@
         },
         "transport": "bus",
         "transport_description": {
-            "fr": "2000km de bus 39h. Certain font de l'ultra trail, moi je fais de l'ultra bus, à chacun son everest. Au passage j'ai vu de très bon films ! Happy Yann :)",
-            "en": "2,000 km by bus, 39 hours. Some people do ultra-trail running, I do ultra-bussing—to each their own Everest. By the way, I watched some really good movies! Happy Yann :)",
-            "es": "2000 km en autobús, 39 horas. Algunos hacen ultra trail, yo hago ultra bus; cada quien tiene su propio Everest. ¡Por cierto, vi muy buenas películas! Happy Yann :)"
+            "fr": "2 000km de bus 39h. Certain font de l'ultra trail, moi je fais de l'ultra bus, à chacun son everest. Au passage j'ai vu de très bon films ! Happy Yann :)",
+            "en": "2,000 km by bus, 39 hours. Some people do ultra trail running, I do ultra bus, each their own Everest. By the way, I watched some really good movies! Happy Yann :)",
+            "es": "2 000 km en autobús, 39 horas. Algunos hacen ultra trail, yo hago ultra bus; cada quien tiene su propio Everest. ¡Por cierto, vi muy buenas películas! Happy Yann :)"
         },
         "distance": 2050
     },
@@ -33,13 +33,90 @@
             -12.986524860621891,
             -38.44525717528903
         ],
-        "image": "assets/images/brazil/",
+        "image": "assets/images/brazil/salvador.jpeg",
         "description": {
             "fr": "",
             "en": "",
             "es": ""
         },
         "transport": "bus",
-        "distance": 582
+        "distance": 820
+    },
+    {
+        "name": {
+            "fr": "Recife 🇧🇷",
+            "en": "Recife 🇧🇷",
+            "es": "Recife 🇧🇷"
+        },
+        "coords": [
+            -8.056875907111756,
+            -34.88136384344989
+        ],
+        "image": "assets/images/brazil/recife.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "transport": "bus",
+        "distance": 800
+    },
+    {
+        "name": {
+            "fr": "Fortaleza 🇧🇷",
+            "en": "Fortaleza 🇧🇷",
+            "es": "Fortaleza 🇧🇷"
+        },
+        "coords": [
+            -3.7302165594581296,
+            -38.52793085041916
+        ],
+        "image": "assets/images/brazil/fortaleza.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "transport": "bus",
+        "distance": 35
+    },
+    {
+        "name": {
+            "fr": "Cumbuco 🇧🇷",
+            "en": "Cumbuco 🇧🇷",
+            "es": "Cumbuco 🇧🇷"
+        },
+        "coords": [
+            -3.626910,
+            -38.728338
+        ],
+        "image": "assets/images/brazil/cumbuco.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "transport": "bus",
+        "distance": 295
+    },
+    {
+        "name": {
+            "fr": "Jericoacoara 🇧🇷",
+            "en": "Jericoacoara 🇧🇷",
+            "es": "Jericoacoara 🇧🇷"
+        },
+        "coords": [
+            -2.7977012532078995,
+            -40.51251543117662
+        ],
+        "image": "assets/images/brazil/jericoacoara.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "subpage_path": "assets/subpages/jericoacoara",
+        "transport": "bus",
+        "distance": 0
     }
 ]

@@ -218,6 +218,10 @@ export class JourneyManager {
         const iconName = TRANSPORT_ICONS[currentStop.transport];
         if (!iconName) return;
 
+        const hasTransportText = Boolean(getLangText(currentStop.transport_description, this.currentLang)?.trim());
+        const hasTransportPhoto = Boolean(currentStop.transport_image);
+        const hasInteractiveContent = hasTransportText || hasTransportPhoto;
+
         try {
             const tempLine = L.geodesic([currentStop.coords, nextStop.coords], {
                 steps: 50,
@@ -235,9 +239,13 @@ export class JourneyManager {
             const midIndex = Math.floor(latlngs.length / 2);
             const midPoint = latlngs[midIndex];
 
+            const iconStyle = hasInteractiveContent
+                ? "color: white; text-shadow: 0 0 2px black; opacity: 1; cursor: pointer;"
+                : "color: white; text-shadow: 0 0 2px black; opacity: 0.65; cursor: default;";
+
             const icon = L.divIcon({
-                className: "transport-icons",
-                html: `<span class="material-icons" style="color: white; text-shadow: 0 0 2px black;">${iconName}</span>`,
+                className: "transport-icons" + (hasInteractiveContent ? "" : " is-static"),
+                html: `<span class="material-icons" style="${iconStyle}">${iconName}</span>`,
                 iconSize: null,
                 iconAnchor: null,
                 zIndexOffset: 0,
@@ -246,16 +254,21 @@ export class JourneyManager {
             [0, 360, -360].forEach(offset => {
                 const marker = L.marker([midPoint.lat, midPoint.lng + offset], {
                     icon: icon,
-                    zIndexOffset: 1000
-                }).bindPopup(popupHtml).addTo(this.layers.icons);
+                    zIndexOffset: 1000,
+                    interactive: hasInteractiveContent
+                }).addTo(this.layers.icons);
 
-                marker.on('mouseover', function () {
-                    this.openPopup();
-                });
+                if (hasInteractiveContent && popupHtml) {
+                    marker.bindPopup(popupHtml);
 
-                marker.on('click', function () {
-                    this.openPopup();
-                });
+                    marker.on('mouseover', function () {
+                        this.openPopup();
+                    });
+
+                    marker.on('click', function () {
+                        this.openPopup();
+                    });
+                }
             });
         } catch (e) {
             console.warn("Erreur lors du placement de l'icône de transport:", e);
