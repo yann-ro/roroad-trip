@@ -102,8 +102,8 @@ body {
 .header-yannchill {
     position: fixed;
     left: 10vw;
-    top: 0vh;
-    width: 10vw;
+    top: 0;
+    width: clamp(56px, 10vw, 140px);
 }
 
 .header-exocet {
@@ -133,7 +133,7 @@ body {
     position: fixed;
     right: 7vw;
     top: 0;
-    height: 15vh;
+    height: min(15vh, 15vw);
 }
 
 .to-click span {
