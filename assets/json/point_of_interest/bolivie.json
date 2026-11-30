@@ -70,5 +70,293 @@
             "en": "",
             "es": ""
         }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -16.175051,
+            -69.095682
+        ],
+        "icon": "",
+        "image": "assets/images/bolivie/copacabana-cabana.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -15.995660,
+            -69.187332
+        ],
+        "icon": "",
+        "image": "assets/images/bolivie/copacabana-isla-del-sol.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -16.496666215116335,
+            -68.15215163049365
+        ],
+        "icon": "",
+        "image": "assets/images/bolivie/lapaz-cimeterio.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -16.511741,
+            -68.124963
+        ],
+        "icon": "",
+        "image": "assets/images/bolivie/lapaz-fireongles.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "La casa de la cholita luchadora",
+            "en": "La casa de la cholita luchadora",
+            "es": "La casa de la cholita luchadora"
+        },
+        "coords": [
+            -16.530570425209415,
+            -68.20819523665095
+        ],
+        "icon": "",
+        "image": "assets/images/bolivie/cholita.gif",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -16.495210,
+            -68.139413
+        ],
+        "icon": "",
+        "image": "assets/images/bolivie/lapaz-market.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -16.511535,
+            -68.125145
+        ],
+        "icon": "",
+        "image": "assets/images/bolivie/lapaz-ongles.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -16.495452464540417,
+            -68.13875490954719
+        ],
+        "icon": "cookie",
+        "image": "assets/images/bolivie/lapaz-smile.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -16.208080499175363,
+            -68.25397185739979
+        ],
+        "icon": "hiking",
+        "image": "assets/images/bolivie/pico-austria-start.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -16.188784861498753,
+            -68.25742566550015
+        ],
+        "icon": "volcano",
+        "image": "assets/images/bolivie/pico-austria-summit.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -16.207002,
+            -68.253063
+        ],
+        "icon": "hiking",
+        "image": "assets/images/bolivie/pico-austria.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -16.189771,
+            -68.251199
+        ],
+        "icon": "hiking",
+        "image": "assets/images/bolivie/pico-austria-lake.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -16.200206,
+            -68.255734
+        ],
+        "icon": "hiking",
+        "image": "assets/images/bolivie/pico-austria-team.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -16.286138926941824,
+            -68.13171445269927
+        ],
+        "icon": "",
+        "image": "assets/images/bolivie/potosi-cholita.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -16.273782076312024,
+            -68.14187246805348
+        ],
+        "icon": "",
+        "image": "assets/images/bolivie/potosi-refuge.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "Huayna Potosi Summit 6 088m 🇧🇴",
+            "en": "Huayna Potosi Summit 6 088m 🇧🇴",
+            "es": "Huayna Potosi Summit 6 088m 🇧🇴"
+        },
+        "coords": [
+            -16.261110280436448,
+            -68.15136914274295
+        ],
+        "icon": "volcano",
+        "image": "assets/images/bolivie/potosi-summit.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
     }
 ]

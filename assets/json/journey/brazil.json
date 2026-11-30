@@ -9,6 +9,7 @@
             -23.533185753177076,
             -46.62667274402005
         ],
+        "image": "assets/images/brazil/saopaulo.jpeg",
         "description": {
             "fr": "",
             "en": "",
@@ -20,6 +21,7 @@
             "en": "2,000 km by bus, 39 hours. Some people do ultra trail running, I do ultra bus, each their own Everest. By the way, I watched some really good movies! Happy Yann :)",
             "es": "2 000 km en autobús, 39 horas. Algunos hacen ultra trail, yo hago ultra bus; cada quien tiene su propio Everest. ¡Por cierto, vi muy buenas películas! Happy Yann :)"
         },
+        "transport_image": "assets/images/brazil/bus-salvador.jpeg",
         "distance": 2050
     },
     {
@@ -39,6 +41,7 @@
             "es": ""
         },
         "transport": "bus",
+        "transport_image": "assets/images/brazil/bus-recife.jpeg",
         "distance": 820
     },
     {
@@ -57,6 +60,12 @@
             "es": ""
         },
         "transport": "bus",
+        "transport_image": "assets/images/brazil/bus-fortaleza.jpeg",
+        "transport_description": {
+            "fr": "Grand luxe!",
+            "en": "Super luxourious!",
+            "es": "Gran lujo!"
+        },
         "distance": 800
     },
     {
@@ -65,6 +74,7 @@
             "en": "Fortaleza 🇧🇷",
             "es": "Fortaleza 🇧🇷"
         },
+        "image": "assets/images/brazil/fortaleza.jpeg",
         "coords": [
             -3.7302165594581296,
             -38.52793085041916
@@ -83,6 +93,7 @@
             "en": "Cumbuco 🇧🇷",
             "es": "Cumbuco 🇧🇷"
         },
+        "image": "assets/images/brazil/cumbuco.jpeg",
         "coords": [
             -3.626910,
             -38.728338

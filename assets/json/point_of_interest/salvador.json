@@ -52,5 +52,95 @@
             "en": "",
             "es": ""
         }
+    },
+    {
+        "name": {
+            "fr": "Espiritu de la Montaña",
+            "en": "Espiritu de la Montaña",
+            "es": "Espiritu de la Montaña"
+        },
+        "coords": [
+            13.285240,
+            -87.825923
+        ],
+        "icon": "house",
+        "image": "assets/images/salvador/espiritu-2.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "Espiritu de la Montaña",
+            "en": "Espiritu de la Montaña",
+            "es": "Espiritu de la Montaña"
+        },
+        "coords": [
+            13.273315,
+            -87.838831
+        ],
+        "icon": "volcano",
+        "image": "assets/images/salvador/espiritu-de-la-montana.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "Rick's Farmstay",
+            "en": "Rick's Farmstay",
+            "es": "Rick's Farmstay"
+        },
+        "coords": [
+            13.842231,
+            -89.706959
+        ],
+        "icon": "pets",
+        "image": "assets/images/salvador/rick-farmstay-pig.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "Rick's Farmstay",
+            "en": "Rick's Farmstay",
+            "es": "Rick's Farmstay"
+        },
+        "coords": [
+            13.842940,
+            -89.706766
+        ],
+        "icon": "pets",
+        "image": "assets/images/salvador/rick-farmstay-cabras.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "Good petit homemade breakfast",
+            "en": "Good petit homemade breakfast",
+            "es": "Good petit homemade breakfast"
+        },
+        "coords": [
+            13.928793,
+            -89.827026
+        ],
+        "icon": "cookie",
+        "image": "assets/images/salvador/salvador-breakfast.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
     }
 ]

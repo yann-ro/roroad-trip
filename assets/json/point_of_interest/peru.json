@@ -502,5 +502,41 @@
             "en": "",
             "es": ""
         }
+    },
+    {
+        "name": {
+            "fr": "Yannou a Tacama",
+            "en": "Yannou at Tacama",
+            "es": "Yannou en Tacama"
+        },
+        "coords": [
+            -13.990935,
+            -75.716307
+        ],
+        "icon": "eco",
+        "image": "assets/images/peru/tacama-yann.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "La frontera",
+            "en": "La frontera",
+            "es": "La frontera"
+        },
+        "coords": [
+            -16.225564,
+            -69.095710
+        ],
+        "icon": "",
+        "image": "assets/images/peru/frontera.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
     }
 ]

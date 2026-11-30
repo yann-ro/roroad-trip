@@ -1,0 +1,146 @@
+[
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -12.997321,
+            -38.522162
+        ],
+        "icon": "palette",
+        "image": "assets/images/brazil/salvador-tag.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -23.553377,
+            -46.687408
+        ],
+        "icon": "palette",
+        "image": "assets/images/brazil/saopaulo-tag.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -23.561909,
+            -46.688775
+        ],
+        "icon": "palette",
+        "image": "assets/images/brazil/saopaulo-tag2.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -3.723680,
+            -38.503649
+        ],
+        "icon": "",
+        "image": "assets/images/brazil/fortaleza-festival.gif",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -3.719332,
+            -38.510945
+        ],
+        "icon": "",
+        "image": "assets/images/brazil/fortaleza-food.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "Fortaleza Esporte Clube 🔵🔴",
+            "en": "Fortaleza Esporte Clube 🔵🔴",
+            "es": "Fortaleza Esporte Clube 🔵🔴"
+        },
+        "coords": [
+            -3.806216932960493,
+            -38.52252831999786
+        ],
+        "icon": "",
+        "image": "assets/images/brazil/fortaleza-futbol.gif",
+        "description": {
+            "fr": "2-0 🥳",
+            "en": "2-0 🥳",
+            "es": "2-0 🥳"
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -13.011266,
+            -38.532394
+        ],
+        "icon": "",
+        "image": "assets/images/brazil/salvador-sunset.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "Superkitchen",
+            "en": "Superkitchen",
+            "es": "Superkitchen"
+        },
+        "coords": [
+            -13.003650894034696,
+            -38.528201977894135
+        ],
+        "icon": "",
+        "image": "assets/images/brazil/salvador-superkitchen.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    }
+]

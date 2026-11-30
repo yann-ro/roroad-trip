@@ -18,6 +18,7 @@ poiManager.load([
     "assets/json/point_of_interest/equateur.json",
     "assets/json/point_of_interest/peru.json",
     "assets/json/point_of_interest/bolivie.json",
+    "assets/json/point_of_interest/brazil.json",
 ]);
 
 const journey = new JourneyManager(myMap.map);

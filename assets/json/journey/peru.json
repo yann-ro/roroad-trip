@@ -36,6 +36,7 @@
             "es": ""
         },
         "transport": "bus",
+        "transport_image": "assets/images/peru/bus-huaraz.jpeg",
         "distance": 300
     },
     {
@@ -106,11 +107,11 @@
             -15.840423,
             -70.021985
         ],
-        "image": "assets/images/peru/",
+        "image": "assets/images/peru/puno.jpeg",
         "description": {
-            "fr": "",
-            "en": "",
-            "es": ""
+            "fr": "Lost in translation",
+            "en": "Lost in translation",
+            "es": "Lost in translation"
         },
         "transport": "bus",
         "distance": 150
