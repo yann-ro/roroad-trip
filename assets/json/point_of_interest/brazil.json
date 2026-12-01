@@ -1,7 +1,7 @@
 [
     {
         "name": {
-            "fr": "",
+            "fr": "Giga Tag trop beau",
             "en": "",
             "es": ""
         },
@@ -12,9 +12,9 @@
         "icon": "palette",
         "image": "assets/images/brazil/salvador-tag.jpeg",
         "description": {
-            "fr": "",
-            "en": "",
-            "es": ""
+            "fr": "J'adore ce tag: le style, la taille les couleurs, tout est trop beau",
+            "en": "I love this tag: the style, the size, the colors, everything is so sick",
+            "es": "Me encanta este tag: el estilo, el tamaño, los colores, todo está guapísimo"
         }
     },
     {
@@ -55,9 +55,9 @@
     },
     {
         "name": {
-            "fr": "",
-            "en": "",
-            "es": ""
+            "fr": "Poum-Tchak Poum-Tchak",
+            "en": "Poum-Tchak Poum-Tchak",
+            "es": "Poum-Tchak Poum-Tchak"
         },
         "coords": [
             -3.723680,
@@ -66,9 +66,9 @@
         "icon": "",
         "image": "assets/images/brazil/fortaleza-festival.gif",
         "description": {
-            "fr": "",
-            "en": "",
-            "es": ""
+            "fr": "Fortaleza est en fête et ce soir c'est concert gratuit dans la ville. Acoompagné de Rebecca 🇫🇷, Joao 🇧🇷 et Alexandre 🇧🇷 on profite du bon son (en deuxième partie)!",
+            "en": "Fortaleza is in full party mode and tonight there's a free concert in town. Hanging out with Rebecca 🇫🇷, João 🇧🇷, and Alexandre 🇧🇷, enjoying some good tunes (for the second half)!",
+            "es": "Fortaleza está de fiesta y esta noche hay concierto gratis en la ciudad. Acompañado de Rebecca 🇫🇷, João 🇧🇷 y Alexandre 🇧🇷, ¡disfrutando de buena música (en la segunda parte)!"
         }
     },
     {
@@ -102,16 +102,16 @@
         "icon": "",
         "image": "assets/images/brazil/fortaleza-futbol.gif",
         "description": {
-            "fr": "2-0 🥳",
-            "en": "2-0 🥳",
-            "es": "2-0 🥳"
+            "fr": "Victore de fortaleza 2-0 à domicile pour signer le retour en serie A 🥳 Autant dire que l'aftermatch c'était fou 🔥",
+            "en": "Fortaleza wins 2-0 at home to seal their return to Serie A 🥳 Needless to say, the post-match party was insane 🔥",
+            "es": "Victoria de Fortaleza 2-0 en casa para sellar el regreso a la Serie A 🥳 Sobra decir que el pospartido fue una locura 🔥"
         }
     },
     {
         "name": {
-            "fr": "",
-            "en": "",
-            "es": ""
+            "fr": "Salvador Sunset",
+            "en": "Salvador Sunset",
+            "es": "Salvador Sunset"
         },
         "coords": [
             -13.011266,
@@ -120,9 +120,9 @@
         "icon": "",
         "image": "assets/images/brazil/salvador-sunset.jpeg",
         "description": {
-            "fr": "",
-            "en": "",
-            "es": ""
+            "fr": "Après une journée très tranquille à profiter de la ville, on continue sur la lancée et on profite des dernières lueurs du jour.",
+            "en": "After a super chill day enjoying the city, we keep the vibe going and soak in the last light of day.",
+            "es": "Después de un día muy tranquilo disfrutando de la ciudad, seguimos en la misma línea y aprovechamos las últimas luces del día."
         }
     },
     {
@@ -138,9 +138,9 @@
         "icon": "",
         "image": "assets/images/brazil/salvador-superkitchen.jpeg",
         "description": {
-            "fr": "",
-            "en": "",
-            "es": ""
+            "fr": "Fraîchement arrivé dans l'hostel je tombe nez-à-nez avec ce chef d'oeuvre. J'exagère légèrement mais j'ai trouvé ce paneau de bois très simple mais une très belle façon d'exhiber sa collections de casseroles.",
+            "en": "Freshly arrived at the hostel, I come face-to-face with this masterpiece. Okay, maybe I'm exaggerating slightly, but I found this super simple wooden board to be a really cool way to show off a collection of pots and pans.",
+            "es": "Recién llegado al hostel me topo cara a cara con esta obra maestra. Exagero un poco, pero me pareció que este panel de madera tan sencillo era una forma muy bonita de exhibir su colección de ollas y sartenes."
         }
     }
 ]

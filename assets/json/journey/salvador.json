@@ -73,6 +73,11 @@
         },
         "transport": "moto",
         "transport_image": "assets/images/salvador/salvador-scooter.jpeg",
+        "transport_description": {
+            "fr": "Sego en big motarde: on a pu louer un petit scooter pour deux histoire d'économiser quelques sous, et c'est partie pour la grande aventure sur la Ruta de los flores",
+            "en": "",
+            "es": ""
+        },
         "distance": 55
     },
     {
@@ -110,6 +115,11 @@
         },
         "transport": "moto",
         "transport_image": "assets/images/salvador/ruta-flores-1.gif",
+        "transport_description": {
+            "fr": "Bon alors théoriquement ce scooter n'est pas prévu pour ce type d'activité. Prit de curiosité d'aller voir en dehors des sentiers battus (littéralement), on n'a pousser les ressources de l'engin un peu plus loin.",
+            "en": "Okay, so theoretically this scooter isn't built for this kind of activity. Driven by curiosity to go off the beaten path (literally), we pushed the little machine's limits a bit further.",
+            "es": "Bueno, en teoría esta scooter no está pensada para este tipo de actividad. Movidos por la curiosidad de salirnos de los caminos trillados (literalmente), pusimos un poco más al límite las capacidades del cacharro."
+        },
         "distance": 46
     },
     {
@@ -129,6 +139,11 @@
         },
         "transport": "moto",
         "transport_image": "assets/images/salvador/ruta-flores-2.gif",
+        "transport_description": {
+            "fr": "sors le cross vollé part 2",
+            "en": "bring out the stolen dirt bike part 2",
+            "es": "saca la moto de cross robada parte 2"
+        },
         "distance": 20
     },
     {

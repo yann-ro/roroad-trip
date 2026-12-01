@@ -11,9 +11,9 @@
         ],
         "image": "assets/images/peru/mancora-wkp-socialsunset.jpeg",
         "description": {
-            "fr": "2 mois de demi dans le petit paradis de Wild Kite Peru",
-            "en": "2 and a half months in the little paradise of Wild Kite Peru",
-            "es": "2 meses y medio en el pequeño paraíso de Wild Kite Peru"
+            "fr": "A peine franchis la frontière on est déjà arrivé à Mancora. Réputé pour son point break constant et ses bonne conditions de kite, cette petite ville où les rumeurs vont à la vitesse du vent sera donc le nouveau lieu de mon volontariat au sein de Wild Kite Peru 😼.",
+            "en": "Barely across the border and we've already arrived in Máncora. Known for its consistent point break and great kitesurfing conditions, this little town where rumors travel at the speed of the wind will be the new spot for my volunteering gig at Wild Kite Peru 😼.",
+            "es": "Apenas cruzada la frontera y ya hemos llegado a Máncora. Conocida por su point break constante y sus buenas condiciones para el kite, este pueblito donde los rumores corren a la velocidad del viento será el nuevo destino de mi voluntariado en Wild Kite Peru 😼."
         },
         "subpage_path": "assets/subpages/mancora",
         "transport": "bus",
@@ -31,12 +31,17 @@
         ],
         "image": "assets/images/peru/huaraz.jpeg",
         "description": {
-            "fr": "",
-            "en": "",
-            "es": ""
+            "fr": "Hoplà c'est le rush !! Après avoir passé 2 mois à la plage, il est temps de rejoindre les 2 loutisks (Mazzy & Eline) à Lima. Ne me voyant pas passer à côté de Huaraz sans faire une petite rando, je fais un stop d'1 jour pour speedrun le trek de la laguna Llaca.",
+            "en": "Whoops, it's crunch time!! After spending 2 months at the beach, it's time to meet up with the two troublemakers (Mazzy & Eline) in Lima. Couldn't imagine passing through Huaraz without squeezing in a little hike, so I'm making a 1-day pit stop to speedrun the Laguna Llaca trek.",
+            "es": "¡Hopla, toca correr!! Después de pasar 2 meses en la playa, es hora de reunirme con las dos locuelas (Mazzy & Eline) en Lima. Como no me veía pasando por Huaraz sin hacer una pequeña ruta, hago una parada de 1 día para hacer un speedrun del trek de la laguna Llaca."
         },
         "transport": "bus",
         "transport_image": "assets/images/peru/bus-huaraz.jpeg",
+        "transport_description": {
+            "fr": "sacré combo: bus de nuit avant, rando la journée puis bus de nuit le soir. Fatigué mais content, maintenant direction Lima",
+            "en": "quite the combo: night bus before, hike during the day, then another night bus in the evening. Tired but happy, now heading to Lima",
+            "es": "menudo combo: bus nocturno antes, ruta durante el día y luego otro bus nocturno por la noche. Cansado pero contento, ahora rumbo a Lima"
+        },
         "distance": 300
     },
     {
@@ -51,9 +56,9 @@
         ],
         "image": "assets/images/peru/lima.jpeg",
         "description": {
-            "fr": "",
-            "en": "",
-            "es": ""
+            "fr": "Première fois que je descends à la Capitale !! On va rester 5 jours, le temps de chiller, découvrir la nourriture locale et profiter d'Halloween",
+            "en": "First time heading down to the Capital!! Staying for 5 days—just enough time to chill, check out the local food, and enjoy Halloween",
+            "es": "¡Primera vez que bajo a la Capital!! Nos vamos a quedar 5 días, el tiempo justo para relajarnos, descubrir la comida local y disfrutar de Halloween"
         },
         "transport": "bus",
         "transport_image": "assets/images/peru/bus-lima.jpeg",
@@ -71,9 +76,9 @@
         ],
         "image": "assets/images/peru/ica-huacachina.jpeg",
         "description": {
-            "fr": "",
-            "en": "",
-            "es": ""
+            "fr": "Le Pérou est un des pays qui compte le plus de climat différent: ici ce sera climat type sahara mais avec en bonus de grands vignobles !! Accomapgné d'Eline c'est le stop parfait en direction du sud pour deux gringos pour profiter d'une dégustation de vin et de ski dans les dunes.",
+            "en": "Peru is one of the countries with the most diverse climates: here it's a Sahara-type climate, with big vineyards as a bonus!! Together with Eline, it's the perfect stop heading south for two gringos to enjoy some wine tasting and sandboarding in the dunes.",
+            "es": "Perú es uno de los países con más climas diferentes: aquí toca clima tipo Sáhara, ¡¡pero con grandes viñedos como extra!! Acompañado de Eline, es la parada perfecta rumbo al sur para dos gringos que quieren disfrutar de una cata de vinos y esquiar en las dunas."
         },
         "transport": "bus",
         "distance": 700
@@ -90,9 +95,9 @@
         ],
         "image": "assets/images/peru/arequipa.jpeg",
         "description": {
-            "fr": "",
-            "en": "",
-            "es": ""
+            "fr": "3 jours dans la ville blanche (couleur de la pierre x conquistadors). Super beau et chill, au programme free walking tour, un peu d'escalade et des dégustations culinaires.",
+            "en": "3 days in the White City (the color of the stone x conquistadors). Super pretty and chill—on the agenda: a free walking tour, a bit of rock climbing, and some food tastings.",
+            "es": "3 días en la Ciudad Blanca (el color de la piedra x conquistadores). Súper bonita y chill; en el plan: free walking tour, un poco de escalada y degustaciones gastronómicas."
         },
         "transport": "bus",
         "distance": 280
