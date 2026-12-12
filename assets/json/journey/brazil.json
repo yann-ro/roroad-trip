@@ -104,6 +104,7 @@
             "es": ""
         },
         "transport": "bus",
+        "transport_image": "assets/images/brazil/bus-cumbuco.jpeg",
         "distance": 295
     },
     {
@@ -116,6 +117,7 @@
             -2.7977012532078995,
             -40.51251543117662
         ],
+        "image": "assets/images/brazil/jericoacoara.jpeg",
         "description": {
             "fr": "",
             "en": "",

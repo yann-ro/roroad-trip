@@ -1,7 +1,7 @@
 import { JourneyManager } from './journey.js';
 import { BackgroundMap } from './map.js';
 import { POIManager } from './point_of_interest.js';
-import { GpxManager } from './gpx.js';
+import { GpxTrek, GpxPara, GpxKite } from './gpx.js';
 
 const myMap = new BackgroundMap("map");
 
@@ -37,7 +37,7 @@ journey.load([
     "assets/json/journey/brazil.json",
 ]);
 
-const myTrek = new GpxManager(myMap.map);
+const myTrek = new GpxTrek(myMap.map);
 myTrek.load([
     'assets/gpx/trek/santa-maria.gpx',
     'assets/gpx/trek/mirador-santa-maria.gpx',
@@ -55,19 +55,15 @@ myTrek.load([
     'assets/gpx/trek/huayna-potosi.gpx',
 ],);
 
-const myPara = new GpxManager(myMap.map);
+const myPara = new GpxPara(myMap.map);
 myPara.load(
     [
         'assets/gpx/para/bucaramanga.gpx',
         'assets/gpx/para/chicamocha.gpx',
     ],
-    {
-        color: '#f029df',
-        weight: 4
-    },
 );
 
-const myKite = new GpxManager(myMap.map);
+const myKite = new GpxKite(myMap.map);
 myKite.load(
     [
         'assets/gpx/kite/isla-blanca.gpx',
@@ -76,11 +72,12 @@ myKite.load(
         'assets/gpx/kite/mancora-upwind.gpx',
         'assets/gpx/kite/cumbuco-1.gpx',
         'assets/gpx/kite/cumbuco-2.gpx',
+        'assets/gpx/kite/prea-play-kiteschool.gpx',
+        'assets/gpx/kite/prea-rancho-do-kite.gpx',
+        'assets/gpx/kite/prea-da-barrinha.gpx',
+        'assets/gpx/kite/downwind-jerico-guriu.gpx',
+        'assets/gpx/kite/downwind-sanfrancisco.gpx'
     ],
-    {
-        color: '#29dff0',
-        weight: 4
-    },
 );
 
 
