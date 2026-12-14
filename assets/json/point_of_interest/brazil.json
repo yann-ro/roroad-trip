@@ -142,5 +142,149 @@
             "en": "Freshly arrived at the hostel, I come face-to-face with this masterpiece. Okay, maybe I'm exaggerating slightly, but I found this super simple wooden board to be a really cool way to show off a collection of pots and pans.",
             "es": "Recién llegado al hostel me topo cara a cara con esta obra maestra. Exagero un poco, pero me pareció que este panel de madera tan sencillo era una forma muy bonita de exhibir su colección de ollas y sartenes."
         }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -2.791280,
+            -40.506491
+        ],
+        "icon": "",
+        "image": "assets/images/brazil/jeri-ane.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -2.792847,
+            -40.514548
+        ],
+        "icon": "",
+        "image": "assets/images/brazil/jeri-school-bus.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -2.803815,
+            -40.522106
+        ],
+        "icon": "",
+        "image": "assets/images/brazil/jeri-sunset.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -2.817240,
+            -40.411117
+        ],
+        "icon": "",
+        "image": "assets/images/brazil/prea.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -2.793829,
+            -40.515754
+        ],
+        "icon": "",
+        "image": "assets/images/brazil/jeri-bbeco.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -2.797178,
+            -40.514806
+        ],
+        "icon": "",
+        "image": "assets/images/brazil/jeri-beco.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -2.796055,
+            -40.518638
+        ],
+        "icon": "",
+        "image": "assets/images/brazil/jeri-caipi.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -2.793214,
+            -40.519782
+        ],
+        "icon": "",
+        "image": "assets/images/brazil/jeri-noel.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
     }
 ]

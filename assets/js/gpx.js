@@ -12,6 +12,13 @@ export class GpxManager {
         return {};
     }
 
+    getMediaSource(gpxUrl) {
+        return {
+            type: 'video',
+            url: gpxUrl.replace(/\.gpx$/i, '.mp4')
+        };
+    }
+
     async load(gpxUrls, options = {}) {
         const resolvedOptions = this.getDefaultOptions(options);
         const urls = Array.isArray(gpxUrls) ? gpxUrls : [gpxUrls];
@@ -37,10 +44,11 @@ export class GpxManager {
             if (coordinates.length < 2) return null;
 
             const polyline = L.polyline(coordinates, options);
-            const mp4Url = gpxUrl.replace(/\.gpx$/i, '.mp4');
-            const hasVideo = await this.checkFileExists(mp4Url);
+            const mediaSource = this.getMediaSource(gpxUrl);
+            const exists = mediaSource?.url ? await this.checkFileExists(mediaSource.url) : false;
+            const media = exists ? mediaSource : null;
 
-            const tooltipContent = this.createTooltipContent(title, stats, hasVideo ? mp4Url : null);
+            const tooltipContent = this.createTooltipContent(title, stats, media);
             polyline.bindTooltip(tooltipContent, {
                 sticky: true,
                 className: 'trek-tooltip'
@@ -166,12 +174,25 @@ export class GpxManager {
             </div>` : '';
     }
 
-    createTooltipContent(title, stats, videoUrl) {
+    renderImage(imageUrl, alt = '') {
+        return imageUrl ? `
+            <div style="margin-top: 8px; opacity: 1;">
+                <img src="${imageUrl}" alt="${alt}" style="width: 100%; height: auto; border-radius: 4px; display: block;" />
+            </div>` : '';
+    }
+
+    renderMedia(media, alt = '') {
+        if (!media || !media.url) return '';
+        if (media.type === 'image') return this.renderImage(media.url, alt);
+        return this.renderVideo(media.url);
+    }
+
+    createTooltipContent(title, stats, media) {
         return `
             <div style="font-size: 13px; line-height: 1.4; width: 800px">
                 <strong style="font-size: 14px; color: #2c3e50;">${title}</strong><br/>
                 <hr style="margin: 4px 0; border: 0; border-top: 1px solid #ccc;"/>
-                ${this.renderVideo(videoUrl)}
+                ${this.renderMedia(media, title)}
                 📏 Distance : <b>${stats.distanceKm} km</b><br/>
                 📈 D+/D- : <b>+${stats.elevationGainM} m/-${stats.elevationLossM} m</b><br/>
                 ⏱️ Duration : <b>${stats.duration}</b>
@@ -196,7 +217,7 @@ export class GpxTrek extends GpxManager {
         return { avgSpeedKmh };
     }
 
-    createTooltipContent(title, stats, videoUrl) {
+    createTooltipContent(title, stats, media) {
         const speedLine = stats.avgSpeedKmh
             ? `🥾 Vitesse moyenne : <b>${stats.avgSpeedKmh} km/h</b><br/>`
             : '';
@@ -205,7 +226,7 @@ export class GpxTrek extends GpxManager {
             <div style="font-size: 13px; line-height: 1.4; width: 800px">
                 <strong style="font-size: 14px; color: #ff7800;">🥾 Trek — ${title}</strong><br/>
                 <hr style="margin: 4px 0; border: 0; border-top: 1px solid #ccc;"/>
-                ${this.renderVideo(videoUrl)}
+                ${this.renderMedia(media, title)}
                 📏 Distance : <b>${stats.distanceKm} km</b><br/>
                 📈 D+/D- : <b>+${stats.elevationGainM} m/-${stats.elevationLossM} m</b><br/>
                 ⏱️ Duration : <b>${stats.duration}</b><br/>
@@ -220,6 +241,13 @@ export class GpxKite extends GpxManager {
         return { color: '#29dff0', weight: 4, ...options };
     }
 
+    getMediaSource(gpxUrl) {
+        return {
+            type: 'image',
+            url: gpxUrl.replace(/\.gpx$/i, '.jpeg')
+        };
+    }
+
     getExtraStats(_xmlDoc, _points, _coordinates, { distanceKmNum, durationHours }) {
         const avgSpeedKnots = durationHours && durationHours > 0
             ? ((distanceKmNum / durationHours) * 0.539957).toFixed(1)
@@ -227,7 +255,7 @@ export class GpxKite extends GpxManager {
         return { avgSpeedKnots };
     }
 
-    createTooltipContent(title, stats, videoUrl) {
+    createTooltipContent(title, stats, media) {
         const knotsLine = stats.avgSpeedKnots
             ? `💨 Vitesse moyenne : <b>${stats.avgSpeedKnots} nds</b><br/>`
             : '';
@@ -236,6 +264,7 @@ export class GpxKite extends GpxManager {
             <div style="font-size: 13px; line-height: 1.4; width: 400px">
                 <strong style="font-size: 14px; color: #29dff0;">🪁 Kite — ${title}</strong><br/>
                 <hr style="margin: 4px 0; border: 0; border-top: 1px solid #ccc;"/>
+                ${this.renderMedia(media, title)}
                 🌊 Distance : <b>${stats.distanceKm} km</b><br/>
                 ⏱️ Session duration : <b>${stats.duration}</b><br/>
                 ${knotsLine}
@@ -268,7 +297,7 @@ export class GpxPara extends GpxManager {
         };
     }
 
-    createTooltipContent(title, stats, videoUrl) {
+    createTooltipContent(title, stats, media) {
         const maxAltLine = stats.maxAltitudeM !== null
             ? `🏔️ Altitude max : <b>${stats.maxAltitudeM} m</b><br/>`
             : '';
@@ -280,7 +309,7 @@ export class GpxPara extends GpxManager {
             <div style="font-size: 13px; line-height: 1.4; width: 800px">
                 <strong style="font-size: 14px; color: #f029df;">🪂 Parapente — ${title}</strong><br/>
                 <hr style="margin: 4px 0; border: 0; border-top: 1px solid #ccc;"/>
-                ${this.renderVideo(videoUrl)}
+                ${this.renderMedia(media, title)}
                 📏 Distance : <b>${stats.distanceKm} km</b><br/>
                 📉 D- : <b>-${stats.elevationLossM} m</b><br/>
                 ${maxAltLine}

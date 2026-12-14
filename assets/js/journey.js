@@ -157,38 +157,33 @@ export class JourneyManager {
     }
 
     _drawStops() {
-        const donePoints = this.journeyData.filter(p => p.status === "done");
-        const lastDonePoint = donePoints[donePoints.length - 1];
-
         this.journeyData.forEach((stop, index) => {
-            const isLastDone = (stop === lastDonePoint);
+            const hasSubpages = Boolean(stop.subpage_path && stop.subpage_path.length > 0);
 
-            let markerOptions = {};
+            let extraClass = "";
+            let zIndexOffset = 0;
 
-            if (isLastDone) {
-                markerOptions.icon = L.divIcon({
-                    className: 'last-stop-blink',
-                    iconSize: null,
-                    iconAnchor: null,
-                    zIndexOffset: 99999,
-                });
-            } else {
-                let extraClass = "";
-                if (stop.subpage_path && stop.subpage_path.length > 0) {
-                    extraClass = " has-subpages";
-                } else if (stop.image) {
-                    extraClass = " has-image";
-                }
-
-                markerOptions.icon = L.divIcon({
-                    className: 'marker-done' + extraClass,
-                    iconSize: null,
-                    iconAnchor: null,
-                    zIndexOffset: 99999
-                });
+            if (hasSubpages) {
+                extraClass = " has-subpages";
+                zIndexOffset = 10000;
+            } else if (stop.image) {
+                extraClass = " has-image";
             }
 
-            this._addContinuousMarker(stop.coords, this._getPopupContentStop(stop, index + 1), markerOptions);
+            const markerOptions = {
+                icon: L.divIcon({
+                    className: 'marker-done' + extraClass,
+                    iconSize: null,
+                    iconAnchor: null
+                }),
+                zIndexOffset
+            };
+
+            this._addContinuousMarker(
+                stop.coords,
+                this._getPopupContentStop(stop, index + 1),
+                markerOptions
+            );
 
             if (index < this.journeyData.length - 1) {
                 this._addTransportIcon(stop, this.journeyData[index + 1], this._getPopupContentTransport(stop));
@@ -203,6 +198,10 @@ export class JourneyManager {
             const marker = L.marker(adjustedCoords, options)
                 .bindPopup(popupHtml)
                 .addTo(this.layers.markers);
+
+            if (options.zIndexOffset) {
+                marker.setZIndexOffset(options.zIndexOffset);
+            }
 
             marker.on('mouseover', function () {
                 this.openPopup();

@@ -134,6 +134,7 @@ body {
     height: 24px;
     margin-left: -12px;
     margin-top: -12px;
+    z-index: 1000;
 }
 
 .marker-done:hover {

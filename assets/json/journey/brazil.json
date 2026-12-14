@@ -124,7 +124,26 @@
             "es": ""
         },
         "subpage_path": "assets/subpages/jericoacoara",
-        "transport": "bus",
+        "transport": "car",
+        "distance": 15
+    },
+    {
+        "name": {
+            "fr": "Guriú 🇧🇷",
+            "en": "Guriú 🇧🇷",
+            "es": "Guriú 🇧🇷"
+        },
+        "coords": [
+            -2.8501384451540583,
+            -40.592128279761546
+        ],
+        "image": "assets/images/brazil/guriu.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "transport": "car",
         "distance": 0
     }
 ]
