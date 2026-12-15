@@ -125,6 +125,7 @@
         },
         "subpage_path": "assets/subpages/jericoacoara",
         "transport": "car",
+        "transport_image": "assets/images/brazil/jeri-guriu.gif",
         "distance": 15
     },
     {

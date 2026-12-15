@@ -286,5 +286,77 @@
             "en": "",
             "es": ""
         }
+    },
+    {
+        "name": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
+        "coords": [
+            -2.79514479542538,
+            -40.51319708849636
+        ],
+        "icon": "",
+        "image": "assets/images/brazil/treehouse-coffe.gif",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "Origem",
+            "en": "Origem",
+            "es": "Origem"
+        },
+        "coords": [
+            -2.7949838061086845,
+            -40.51747213739144
+        ],
+        "icon": "",
+        "image": "assets/images/brazil/jeri-party.gif",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        }
+    },
+    {
+        "name": {
+            "fr": "Ponta Do Vento",
+            "en": "Ponta Do Vento",
+            "es": "Ponta Do Vento"
+        },
+        "coords": [
+            -2.849745808938459,
+            -40.59740848004129
+        ],
+        "icon": "",
+        "image": "assets/images/brazil/guriu-coloc.jpeg",
+        "description": {
+            "fr": "Nouvelle coloc: au programme kite tous les jours et chill.",
+            "en": "New flatshare: on the agenda, kite every day and chill.",
+            "es": "Nuevo piso compartido: en el plan, kite todos los días y chill."
+        }
+    },
+    {
+        "name": {
+            "fr": "Nose Check",
+            "en": "Nose Check",
+            "es": "Nose Check"
+        },
+        "coords": [
+            -2.849066,
+            -40.600143
+        ],
+        "icon": "",
+        "image": "assets/images/brazil/guriu-nosecheck.jpeg",
+        "description": {
+            "fr": "ça va, il est toujours en vie. Par contre va falloir mettre plus de crème.",
+            "en": "He's fine, he's still alive. Though we're going to need to put on more sunscreen.",
+            "es": "está bien, sigue vivo. Eso sí, habrá que ponerse más crema."
+        }
     }
 ]
