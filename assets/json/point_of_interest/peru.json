@@ -451,9 +451,9 @@
     },
     {
         "name": {
-            "fr": "Sand Skiing",
-            "en": "Sand Skiing",
-            "es": "Sand Skiing"
+            "fr": "Sand Skiing: Sur les traces de Mr Thovex",
+            "en": "Sand Skiing: Following in the footsteps of Mr. Thovex",
+            "es": "Sand Skiing: Siguiendo los pasos de Mr. Thovex"
         },
         "coords": [
             -14.092567,
@@ -462,9 +462,9 @@
         "icon": "surfing",
         "image": "assets/images/peru/sand-ski.gif",
         "description": {
-            "fr": "",
-            "en": "",
-            "es": ""
+            "fr": "ça ressemble à de la neige de printemps qui colle bien mais tellement coolos 😍",
+            "en": "Looks just like sticky spring snow, but so much fun 😍",
+            "es": "Parece nieve primavera de esa que se pega bastante, pero qué gustazo 😍"
         }
     },
     {
@@ -480,9 +480,9 @@
         "icon": "group",
         "image": "assets/images/peru/tacama-degustation.jpeg",
         "description": {
-            "fr": "",
-            "en": "",
-            "es": ""
+            "fr": "Pas fachés avec la bouteille ces deux là!",
+            "en": "Those two definitely aren't shy with the bottle!",
+            "es": "¡Esos dos no le hacen ascos a la botella!"
         }
     },
     {

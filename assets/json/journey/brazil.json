@@ -42,6 +42,11 @@
         },
         "transport": "bus",
         "transport_image": "assets/images/brazil/bus-recife.jpeg",
+        "transport_description": {
+            "fr": "",
+            "en": "",
+            "es": ""
+        },
         "distance": 820
     },
     {
@@ -50,14 +55,15 @@
             "en": "Recife 🇧🇷",
             "es": "Recife 🇧🇷"
         },
+        "image": "assets/images/brazil/recife.jpeg",
         "coords": [
             -8.056875907111756,
             -34.88136384344989
         ],
         "description": {
-            "fr": "",
-            "en": "",
-            "es": ""
+            "fr": "éclaté, lavé, pas motivé, je reste 2h et je skip la ville direction Fortaleza.",
+            "en": "Wiped out, drained, zero motivation—staying for 2 hours and skipping the city, heading straight to Fortaleza.",
+            "es": "Reventado, agotado, sin motivación; me quedo 2 horas y me salto la ciudad rumbo a Fortaleza."
         },
         "transport": "bus",
         "transport_image": "assets/images/brazil/bus-fortaleza.jpeg",
@@ -80,9 +86,9 @@
             -38.52793085041916
         ],
         "description": {
-            "fr": "",
-            "en": "",
-            "es": ""
+            "fr": "5 min après être arrivé à l'hostel, c'est un accueil chaleureux: direction la plage avec un petit groupe de 3 Joao, Alessandre (:brazil:) et Henri (:allemand:). Au programme: discussions, plouf dans l'eau et dégustation de coco et caïpirinha. Super ambiance, par la suite un petit festival, un match de foot et une petite location de kite à la journée !!",
+            "en": "5 minutes after arriving at the hostel, a warm welcome: heading straight to the beach with a small group of 3—João, Alessandre (🇧🇷), and Henri (🇩🇪). On the agenda: chatting, a dip in the water, and enjoying fresh coconut and caipirinha. Great vibes! Afterwards, a little festival, a soccer match, and a quick day rental of some kite gear!!",
+            "es": "5 minutos después de llegar al hostel, una cálida bienvenida: directo a la playa con un pequeño grupo de 3: João, Alessandre (🇧🇷) y Henri (🇩🇪). En el programa: charlas, chapuzón en el agua y degustación de coco y caipiriña. ¡Muy buen ambiente! Después, un pequeño festival, un partido de fútbol y un alquiler de kite por el día!!"
         },
         "transport": "bus",
         "distance": 35
@@ -99,9 +105,9 @@
             -38.728338
         ],
         "description": {
-            "fr": "",
-            "en": "",
-            "es": ""
+            "fr": "Passage express pour une journée à l'indiana hostel: le vent est plus léger que sur le reste de la côte mais une vrai goût de reviens-y 👀",
+            "en": "Quick one-day stop at Indiana Hostel: the wind is lighter than along the rest of the coast, definitely leaves you wanting more 👀",
+            "es": "Paso exprés de un día por el Indiana Hostel: el viento es más suave que en el resto de la costa, pero definitivamente te deja con ganas de volver 👀"
         },
         "transport": "bus",
         "transport_image": "assets/images/brazil/bus-cumbuco.jpeg",
@@ -119,13 +125,18 @@
         ],
         "image": "assets/images/brazil/jericoacoara.jpeg",
         "description": {
-            "fr": "",
-            "en": "",
-            "es": ""
+            "fr": "2 semaines de volontariat au Treehouse Kitecamp Jericoacoara. Au programme une ascencion sociale puis une démission après quelques désaccord avec les conditions du volontariat 👀",
+            "en": "2 weeks of volunteering at Treehouse Kitecamp Jericoacoara. On the agenda: climbing the social ladder, followed by resigning after a few disagreements over the volunteering conditions 👀",
+            "es": "2 semanas de voluntariado en el Treehouse Kitecamp Jericoacoara. En el programa: un ascenso social y luego una renuncia tras algunos desacuerdos con las condiciones del voluntariado 👀"
         },
         "subpage_path": "assets/subpages/jericoacoara",
         "transport": "car",
         "transport_image": "assets/images/brazil/jeri-guriu.gif",
+        "transport_description": {
+            "fr": "I wanna boom-bang-bang",
+            "en": "I wanna boom-bang-bang",
+            "es": "I wanna boom-bang-bang"
+        },
         "distance": 15
     },
     {
@@ -140,9 +151,9 @@
         ],
         "image": "assets/images/brazil/guriu.jpeg",
         "description": {
-            "fr": "",
-            "en": "",
-            "es": ""
+            "fr": "Après la demission du volontariat à Jerico place aux vacances à Guriu !! On prend une coloc (chambre) à 3 en face du spot. Armé de ma 8m2 c'est parti pour s'entraîner tous les jours pendant la période du vent 🌀💪",
+            "en": "After quitting the volunteer work in Jeri, it's time for vacation in Guriú!! We're getting a shared room for 3 right across from the spot. Armed with my 8m², it's time to train every day during the windy season 🌀💪",
+            "es": "¡Después de renunciar al voluntariado en Jeri, llegan las vacaciones en Guriú! Tomamos una habitación compartida para 3 justo enfrente del spot. Armado con mi 8m², ¡a entrenar todos los días durante la temporada de viento! 🌀💪"
         },
         "transport": "car",
         "distance": 0
