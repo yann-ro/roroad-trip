@@ -151,9 +151,28 @@
         ],
         "image": "assets/images/brazil/guriu.jpeg",
         "description": {
-            "fr": "Après la demission du volontariat à Jerico place aux vacances à Guriu !! On prend une coloc (chambre) à 3 en face du spot. Armé de ma 8m2 c'est parti pour s'entraîner tous les jours pendant la période du vent 🌀💪",
-            "en": "After quitting the volunteer work in Jeri, it's time for vacation in Guriú!! We're getting a shared room for 3 right across from the spot. Armed with my 8m², it's time to train every day during the windy season 🌀💪",
-            "es": "¡Después de renunciar al voluntariado en Jeri, llegan las vacaciones en Guriú! Tomamos una habitación compartida para 3 justo enfrente del spot. Armado con mi 8m², ¡a entrenar todos los días durante la temporada de viento! 🌀💪"
+            "fr": "Après la démission du volontariat à Jerico place aux vacances à Guriu !! Petite coloc (chambre) à 3 avec Lyron, Brice puis Alex en face du spot. Armé de ma 8m2, c'est parti pour s'entraîner tous les jours pendant une semaine 🌀💪",
+            "en": "After quitting the volunteer work in Jeri, it's time for vacation in Guriú!! A small shared room for 3 with Lyron, Brice, then Alex right across from the spot. Armed with my 8m², it's time to train every day during one week 🌀💪",
+            "es": "¡Después de renunciar al voluntariado en Jeri, llegan las vacaciones en Guriú! Una pequeña habitación compartida para 3 con Lyron, Brice y luego Alex justo enfrente del spot. Armado con mi 8m², ¡a entrenar todos los días durante una semana! 🌀💪"
+        },
+        "transport": "car",
+        "distance": 0
+    },
+    {
+        "name": {
+            "fr": "Preá 🇧🇷",
+            "en": "Preá 🇧🇷",
+            "es": "Preá 🇧🇷"
+        },
+        "coords": [
+            -2.8176916536118313,
+            -40.41385147390666
+        ],
+        "image": "assets/images/brazil/prea.jpeg",
+        "description": {
+            "fr": "",
+            "en": "",
+            "es": ""
         },
         "transport": "car",
         "distance": 0
