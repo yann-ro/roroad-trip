@@ -297,7 +297,7 @@ The kite team:
 </div>
   
 
-### Animals
+### <span class="lang-fr">Animaux</span> <span class="lang-en">Animals</span> <span class="lang-es">Animales</span>
 
 <div class="lang-fr" markdown="1">
 

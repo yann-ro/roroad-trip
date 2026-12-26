@@ -170,9 +170,27 @@
         ],
         "image": "assets/images/brazil/prea.jpeg",
         "description": {
-            "fr": "",
-            "en": "",
-            "es": ""
+            "fr": "Une semaine à Préa pour se prendre une tartine de vent",
+            "en": "A week in Preá to get slapped with a ton of wind",
+            "es": "Una semana en Preá para comernos una buena ración de viento"
+        },
+        "transport": "bus",
+        "distance": 295
+    },
+    {
+        "name": {
+            "fr": "Cumbuco 2 🇧🇷",
+            "en": "Cumbuco 2 🇧🇷",
+            "es": "Cumbuco 2 🇧🇷"
+        },
+        "coords": [
+            -3.628954,
+            -38.726140
+        ],
+        "description": {
+            "fr": "Chose promise, chose due, retour à Cumbuco pour 15j : au programme Noël et Nouvel An à l'Indiana !",
+            "en": "Promise kept—back in Cumbuco for 15 days: Christmas and New Year's at Indiana on the schedule!",
+            "es": "Lo prometido es deuda, de vuelta en Cumbuco por 15 días: ¡en el plan, Navidad y Año Nuevo en el Indiana!"
         },
         "transport": "car",
         "distance": 0

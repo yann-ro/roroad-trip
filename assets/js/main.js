@@ -76,7 +76,8 @@ myKite.load(
         'assets/gpx/kite/prea-rancho-do-kite.gpx',
         'assets/gpx/kite/prea-da-barrinha.gpx',
         'assets/gpx/kite/downwind-jerico-guriu.gpx',
-        'assets/gpx/kite/downwind-sanfrancisco.gpx'
+        'assets/gpx/kite/downwind-sanfrancisco.gpx',
+        'assets/gpx/kite/cahuipe.gpx'
     ],
 );
 
