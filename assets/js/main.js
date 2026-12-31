@@ -1,44 +1,20 @@
 import { JourneyManager } from './journey.js';
 import { BackgroundMap } from './map.js';
 import { POIManager } from './point_of_interest.js';
+import { journeyFiles, poiFiles } from './countries.js';
+import { TripPlayer } from './trip_player.js';
+import { addFilters } from './filters.js';
+import { flyToBounds } from './fly.js';
 import { GpxTrek, GpxPara, GpxKite } from './gpx.js';
 
 const myMap = new BackgroundMap("map");
 
-const poiManager = new POIManager(myMap.map);
-poiManager.load([
-    "assets/json/point_of_interest/transat-aller.json",
-    "assets/json/point_of_interest/mexique.json",
-    "assets/json/point_of_interest/guatemala.json",
-    "assets/json/point_of_interest/salvador.json",
-    "assets/json/point_of_interest/nicaragua.json",
-    "assets/json/point_of_interest/costa-rica.json",
-    "assets/json/point_of_interest/panama.json",
-    "assets/json/point_of_interest/colombie.json",
-    "assets/json/point_of_interest/equateur.json",
-    "assets/json/point_of_interest/peru.json",
-    "assets/json/point_of_interest/bolivie.json",
-    "assets/json/point_of_interest/brazil.json",
-]);
-
+const pois = new POIManager(myMap.map);
 const journey = new JourneyManager(myMap.map);
-journey.load([
-    "assets/json/journey/transat-aller.json",
-    "assets/json/journey/mexique.json",
-    "assets/json/journey/guatemala.json",
-    "assets/json/journey/salvador.json",
-    "assets/json/journey/nicaragua.json",
-    "assets/json/journey/costa-rica.json",
-    "assets/json/journey/panama.json",
-    "assets/json/journey/colombie.json",
-    "assets/json/journey/equateur.json",
-    "assets/json/journey/peru.json",
-    "assets/json/journey/bolivie.json",
-    "assets/json/journey/brazil.json",
-]);
+const loadingPlaces = [pois.load(poiFiles), journey.load(journeyFiles)];
 
 const myTrek = new GpxTrek(myMap.map);
-myTrek.load([
+const loadingTreks = myTrek.load([
     'assets/gpx/trek/santa-maria.gpx',
     'assets/gpx/trek/mirador-santa-maria.gpx',
     'assets/gpx/trek/fuego.gpx',
@@ -56,7 +32,7 @@ myTrek.load([
 ],);
 
 const myPara = new GpxPara(myMap.map);
-myPara.load(
+const loadingParas = myPara.load(
     [
         'assets/gpx/para/bucaramanga.gpx',
         'assets/gpx/para/chicamocha.gpx',
@@ -64,7 +40,7 @@ myPara.load(
 );
 
 const myKite = new GpxKite(myMap.map);
-myKite.load(
+const loadingKites = myKite.load(
     [
         'assets/gpx/kite/isla-blanca.gpx',
         'assets/gpx/kite/ikarus.gpx',
@@ -80,6 +56,43 @@ myKite.load(
         'assets/gpx/kite/cahuipe.gpx'
     ],
 );
+
+
+// === Exploration : filtres, lecture du voyage, drapeaux, liens directs ===
+addFilters(myMap.map, {
+    pois: pois.layer,
+    transports: journey.layers.icons,
+    trek: myTrek.layerGroup,
+    kite: myKite.layerGroup,
+    para: myPara.layerGroup
+});
+
+Promise.all(loadingPlaces).then(async () => {
+    if (!journey.journeyData.length) return;
+    const player = new TripPlayer(myMap.map, journey, pois);
+
+    journey.onFlagClick = flag => {
+        player.pause();
+        flyToBounds(myMap.map, journey.boundsOf(flag), 9);
+    };
+
+    // Liens directs : #etape-12, #photo=guatemala/pickup.gif, #trace=assets/gpx/trek/fuego.gpx
+    const openHash = async () => {
+        const hash = decodeURIComponent(location.hash.slice(1));
+        const step = hash.match(/^etape-(\d+)$/);
+        if (step) player.goTo(Number(step[1]) - 1);
+        else if (hash.startsWith('photo=')) player.showPhoto(`assets/images/${hash.slice(6)}`);
+        else if (hash.startsWith('trace=')) {
+            const tracks = (await Promise.all([loadingTreks, loadingParas, loadingKites])).flat();
+            const track = tracks.find(line => line?.gpxUrl === hash.slice(6));
+            if (!track) return;
+            await flyToBounds(myMap.map, track.getBounds());
+            track.openPopup();
+        }
+    };
+    window.addEventListener('hashchange', openHash);
+    openHash();
+});
 
 
 // === Menu de langue ===

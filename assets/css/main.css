@@ -366,7 +366,7 @@ body {
 
 /* Fiche d'une trace GPX (trek, kite, parapente) */
 .track-card {
-    width: min(800px, 80vw);
+    width: min(520px, 80vw);
     font-size: 13px;
     line-height: 1.4;
 }

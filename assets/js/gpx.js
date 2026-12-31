@@ -14,7 +14,7 @@ function loadSummaries() {
     return summaries;
 }
 
-// Pas de survol sur un écran tactile : la trace s'ouvre alors au tap, dans une popup
+// Aperçu au survol, sauf sur un écran tactile
 const IS_TOUCH = window.matchMedia('(hover: none)').matches;
 
 export class GpxManager {
@@ -49,10 +49,12 @@ export class GpxManager {
             const content = () => this.createTooltipContent(track.title, track.stats, media, LABELS[SiteLang.get()], renderProfile(track.profile));
 
             const polyline = L.polyline(track.coordinates, options);
-            if (IS_TOUCH) {
-                polyline.bindPopup(content, { className: 'trek-popup' });
-            } else {
+            polyline.bindPopup(content, { className: 'trek-popup' });
+            if (!IS_TOUCH) {
                 polyline.bindTooltip(content, { sticky: true, className: 'trek-tooltip' });
+                // Un clic fixe la fiche : pas besoin de l'aperçu en plus
+                polyline.on('popupopen', () => polyline.closeTooltip());
+                polyline.on('tooltipopen', () => { if (polyline.isPopupOpen()) polyline.closeTooltip(); });
             }
 
             polyline.on('mouseover', () => polyline.setStyle({ weight: options.weight + 3 }));

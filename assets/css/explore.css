@@ -1,0 +1,150 @@
+/* === Barre de lecture du voyage === */
+.trip-player {
+    position: fixed;
+    top: calc(min(15vh, 15vw) + 22px);
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9000;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 10px;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(4px);
+    border-radius: 24px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.trip-player button {
+    border: 0;
+    background: none;
+    color: #333;
+    cursor: pointer;
+    padding: 6px;
+    border-radius: 50%;
+    display: flex;
+}
+
+.trip-player button:hover,
+.trip-player button:focus-visible {
+    background: rgba(0, 0, 0, 0.08);
+}
+
+.trip-player .material-icons {
+    font-size: 22px;
+}
+
+.trip-player .trip-label {
+    width: 230px;
+    border-radius: 12px;
+    display: block;
+    font-family: 'Permanent Marker', cursive;
+    font-size: 15px;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.trip-player input {
+    width: 160px;
+    accent-color: #ff9800;
+    cursor: pointer;
+}
+
+.trip-traveller {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ff9800;
+    color: white;
+    border: 2px solid white;
+    border-radius: 50%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+    box-sizing: border-box;
+}
+
+.trip-traveller .material-icons {
+    font-size: 20px;
+}
+
+/* Dernière étape en date */
+.marker-done.is-current::before {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    border-radius: 50%;
+    background: #ff3b30;
+    animation: pulse-red 2s infinite;
+}
+
+/* === Filtres === */
+.map-filters {
+    background: white;
+}
+
+.map-filters-toggle {
+    border: 0;
+    background: none;
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.map-filters-toggle .material-icons {
+    font-size: 20px;
+}
+
+.map-filters-panel {
+    padding: 4px 12px 8px;
+    font: 14px/1.9 system-ui, sans-serif;
+}
+
+.map-filters-panel label {
+    display: block;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+/* Drapeaux cliquables de la carte de stats */
+.stats-flags button {
+    border: 0;
+    padding: 0;
+    background: none;
+    font: inherit;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.stats-flags button:hover,
+.stats-flags button:focus-visible {
+    transform: scale(1.35);
+}
+
+@media (max-width: 700px) {
+    .trip-player {
+        left: 56px;
+        right: 8px;
+        transform: none;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0 2px;
+        border-radius: 16px;
+    }
+
+    .trip-player .trip-label {
+        order: -2;
+        width: 100%;
+        padding: 4px;
+    }
+
+    .trip-player input {
+        order: -1;
+        width: 100%;
+        margin: 0 6px;
+    }
+}

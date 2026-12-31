@@ -7,6 +7,7 @@ export class POIManager {
     constructor(map) {
         this.map = map;
         this.poisData = [];
+        this.photoMarkers = new Map();
         this.currentLang = SiteLang.get();
         this.layer = L.layerGroup().addTo(this.map);
 
@@ -30,6 +31,10 @@ export class POIManager {
         this.poisData.forEach(poi => {
             this._addContinuousPOI(poi);
         });
+    }
+
+    showMarkers() {
+        this.map.addLayer(this.layer);
     }
 
     _addContinuousPOI(poi) {
@@ -67,6 +72,8 @@ export class POIManager {
                     className: 'custom-poi-popup',
                 })
                 .addTo(this.layer);
+
+            if (offset === 0) this.photoMarkers.set(poi.image, marker);
 
             marker.on('mouseover', function () {
                 this.openPopup();

@@ -1,5 +1,5 @@
 import { loadJsonFiles } from './data.js';
-const TRANSPORT_ICONS = {
+export const TRANSPORT_ICONS = {
     walk: "directions_walk",
     bus: "directions_bus",
     train: "train",
@@ -66,6 +66,9 @@ export class JourneyManager {
     constructor(map) {
         this.map = map;
         this.journeyData = [];
+        this.stopMarkers = [];
+        this.photoMarkers = new Map();
+        this.onFlagClick = null;
         this.currentLang = SiteLang.get();
 
         this.layers = {
@@ -80,7 +83,11 @@ export class JourneyManager {
         this.statsControl.onAdd = () => {
             const div = L.DomUtil.create('div', 'journey-stats-card');
             // Sur mobile la carte est repliée : un tap affiche le détail
-            div.addEventListener('click', () => div.classList.toggle('is-open'));
+            div.addEventListener('click', e => {
+                const flag = e.target.closest('[data-flag]');
+                if (flag) this.onFlagClick?.(flag.dataset.flag);
+                else div.classList.toggle('is-open');
+            });
             L.DomEvent.disableClickPropagation(div);
             L.DomEvent.disableScrollPropagation(div);
             return div;
@@ -113,6 +120,17 @@ export class JourneyManager {
 
     _clearLayers() {
         Object.values(this.layers).forEach(layer => layer.clearLayers());
+    }
+
+    showMarkers() {
+        this.map.addLayer(this.layers.icons);
+    }
+
+    // Zone couverte par les étapes d'un pays
+    boundsOf(flag) {
+        return L.latLngBounds(this.journeyData
+            .filter(stop => getLangText(stop.name, this.currentLang).includes(flag))
+            .map(stop => stop.coords));
     }
 
     _drawPaths() {
@@ -155,6 +173,7 @@ export class JourneyManager {
             } else if (stop.image) {
                 extraClass = " has-image";
             }
+            if (index === this.journeyData.length - 1) extraClass += " is-current";
 
             const markerOptions = {
                 icon: L.divIcon({
@@ -165,7 +184,7 @@ export class JourneyManager {
                 zIndexOffset
             };
 
-            this._addContinuousMarker(
+            this.stopMarkers[index] = this._addContinuousMarker(
                 stop.coords,
                 this._getPopupContentStop(stop, index + 1),
                 markerOptions
@@ -179,7 +198,7 @@ export class JourneyManager {
 
     _addContinuousMarker(coords, popupHtml, options = {}) {
         const offsets = [0, 360, -360];
-        offsets.forEach(offset => {
+        const markers = offsets.map(offset => {
             const adjustedCoords = [coords[0], coords[1] + offset];
             const marker = L.marker(adjustedCoords, options)
                 .bindPopup(popupHtml)
@@ -196,7 +215,10 @@ export class JourneyManager {
             marker.on('click', function () {
                 this.openPopup();
             });
+
+            return marker;
         });
+        return markers[0];
     }
 
     _addTransportIcon(currentStop, nextStop, popupHtml = "") {
@@ -245,6 +267,7 @@ export class JourneyManager {
 
                 if (hasInteractiveContent && popupHtml) {
                     marker.bindPopup(popupHtml);
+                    if (offset === 0 && hasTransportPhoto) this.photoMarkers.set(currentStop.transport_image, marker);
 
                     marker.on('mouseover', function () {
                         this.openPopup();
@@ -333,7 +356,7 @@ export class JourneyManager {
 
         const flagsArray = Array.from(flagsSet);
         const flagsHTML = flagsArray.length > 0
-            ? `<div class="stats-flags">${flagsArray.join('')}</div>`
+            ? `<div class="stats-flags">${flagsArray.map(flag => `<button type="button" data-flag="${flag}">${flag}</button>`).join('')}</div>`
             : '';
 
         const sortedDistances = Object.entries(distances).sort((a, b) => b[1] - a[1]);

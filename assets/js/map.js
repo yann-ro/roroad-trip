@@ -1,6 +1,9 @@
 export class BackgroundMap {
     constructor(divId, center = [25, -20], zoom = 2) {
 
+        // Les popups s'arrêtent sous la barre de lecture
+        L.Popup.mergeOptions({ autoPanPaddingTopLeft: [10, 75] });
+
         this.map = L.map(divId, {
             maxBoundsViscosity: 1.0,
             worldCopyJump: false,
