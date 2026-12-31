@@ -99,4 +99,15 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     document.querySelectorAll('.carousel-container').forEach(initCarousel);
+
+    // Clic sur une photo du récit : plein écran, avec toutes celles de la page
+    const photos = [...document.querySelectorAll('.post-content img:not(.profile-pic)')].filter(img => !img.closest('a, .gallery'));
+    photos.forEach(img => {
+        img.style.cursor = 'zoom-in';
+        img.addEventListener('click', async () => {
+            const { openLightbox } = await import('./lightbox.js');
+            const visible = photos.filter(photo => photo.style.visibility !== 'hidden');
+            openLightbox(visible.map(photo => ({ src: photo.src })), visible.indexOf(img));
+        });
+    });
 });

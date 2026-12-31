@@ -160,8 +160,9 @@ body {
     height: 270px;
     overflow: hidden;
     border: 1px solid #ddd;
-    background: #f0f0f0;
+    background: #f0f0f0 center / cover;
     margin-bottom: 15px;
+    cursor: zoom-in;
 }
 
 .polaroid-image-wrapper img {

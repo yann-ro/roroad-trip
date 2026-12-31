@@ -5,6 +5,7 @@ import { journeyFiles, poiFiles } from './countries.js';
 import { TripPlayer } from './trip_player.js';
 import { addFilters } from './filters.js';
 import { flyToBounds } from './fly.js';
+import { openLightbox } from './lightbox.js';
 import { GpxTrek, GpxPara, GpxKite } from './gpx.js';
 
 const myMap = new BackgroundMap("map");
@@ -93,6 +94,13 @@ Promise.all(loadingPlaces).then(async () => {
     window.addEventListener('hashchange', openHash);
     openHash();
 });
+
+
+// Clic sur la photo d'un polaroid : plein écran
+document.getElementById('map').addEventListener('click', e => {
+    const photo = e.target.closest('.polaroid-image-wrapper img');
+    if (photo) openLightbox([{ src: photo.src, title: photo.alt, text: photo.closest('.polaroid-card').querySelector('.polaroid-description')?.innerHTML }]);
+}, true);
 
 
 // === Menu de langue ===

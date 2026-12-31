@@ -125,6 +125,25 @@
     transform: scale(1.35);
 }
 
+/* Liens ronds à gauche, au-dessus du sac et de "Next steps" */
+.side-link {
+    position: fixed;
+    left: 1%;
+    z-index: 10000;
+    width: calc(10vh + 6px);
+    height: calc(10vh + 6px);
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid white;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.4);
+    font-size: 5vh;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
 @media (max-width: 700px) {
     .trip-player {
         left: 56px;

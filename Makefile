@@ -1,10 +1,13 @@
-.PHONY: up tracks check compress
+.PHONY: up tracks thumbs check compress
 
-up: tracks
+up: tracks thumbs
 	bundle exec jekyll serve --baseurl /roroad-trip
 
 tracks:
 	bundle exec ruby script/build_tracks.rb
+
+thumbs:
+	ruby script/build_thumbs.rb
 
 check:
 	bundle exec ruby script/check.rb

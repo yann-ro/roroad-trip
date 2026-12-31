@@ -35,6 +35,8 @@ layout: home
 
 <div id="map">
 
+<a href="assets/subpages/galerie.html" title="Galerie" aria-label="Galerie" class="side-link to-click" style="bottom: 29vh;">📸</a>
+
 <a href="assets/subpages/dans-ma-valise.html" target="_self" title="dans ma valise" style="position: fixed; left: 1%; bottom: 17vh; z-index: 10000;border-radius: 60%; border: 3px solid #ffffff; background-color: rgba(255,255,255,0.4);">
 <img src="assets/images/valise/sac-rando.png" alt="Dans ma valise" class="to-click" style="height: 10vh">
 </a>

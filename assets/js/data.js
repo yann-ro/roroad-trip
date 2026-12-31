@@ -14,3 +14,13 @@ export async function loadJsonFiles(urls) {
 
     return lists.flat();
 }
+
+// Adresse complète d'un fichier du site, quelle que soit la page d'où on l'appelle
+export function siteUrl(path) {
+    return new URL(`../../${path}`, import.meta.url).href;
+}
+
+// Miniature créée par "make thumbs"
+export function thumbPath(path) {
+    return `${path.replace('assets/images/', 'assets/thumbs/')}.webp`;
+}

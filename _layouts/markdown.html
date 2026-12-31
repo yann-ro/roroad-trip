@@ -4,6 +4,8 @@
 <head>
     {% include head.html %}
     <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap">
+    {% if page.css %}<link rel="stylesheet" href="{{ '/assets/css/' | append: page.css | relative_url }}">{% endif %}
 
     <style>
         /* === Textes traduits : seule la langue choisie est visible === */
@@ -357,10 +359,14 @@
         <a href="{{ '/' | relative_url }}" id="back-link">← Retour à la carte</a>
     </div>
 
-    <article class="post" style="padding: 20px; max-width: 800px; margin: 0 auto;">
+    <article class="post" style="padding: 20px; max-width: {{ page.width | default: '800px' }}; margin: 0 auto;">
         {% unless page.banner %}
         <header class="post-header">
-            <h1 class="post-title" style="text-align: center;">{{ page.title }}</h1>
+            <h1 class="post-title" style="text-align: center;">
+                {%- if page.titles -%}
+                {%- for title in page.titles -%}<span class="lang-{{ title[0] }}">{{ title[1] }}</span>{%- endfor -%}
+                {%- else -%}{{ page.title }}{%- endif -%}
+            </h1>
         </header>
         {% endunless %}
 

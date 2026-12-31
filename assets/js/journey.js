@@ -1,4 +1,4 @@
-import { loadJsonFiles } from './data.js';
+import { loadJsonFiles, thumbPath } from './data.js';
 export const TRANSPORT_ICONS = {
     walk: "directions_walk",
     bus: "directions_bus",
@@ -399,7 +399,7 @@ function toAltText(title) {
 
 export function generatePolaroidHTML(image, title, description, badge = '', linkPath = '', lang = 'fr') {
     const imageBlock = image ? `
-        <div class="polaroid-image-wrapper">
+        <div class="polaroid-image-wrapper" style="background-image: url('${thumbPath(image)}')">
             <img src="${image}" alt="${toAltText(title)}">
         </div>
     ` : '';
