@@ -335,6 +335,7 @@
             }
         }
     </style>
+    <link rel="stylesheet" href="{{ '/assets/css/story.css' | relative_url }}">
     <script src="{{ '/assets/js/subpage.js' | relative_url }}" defer></script>
 </head>
 
@@ -374,6 +375,8 @@
             {{ content | replace: '<img ', '<img loading="lazy" ' }}
         </div>
     </article>
+
+    {% include stories.html %}
 
     <a href="https://forms.gle/EgaQ7tgcw7v7PLp9A" target="_blank" class="bug-report-button" title="Signaler un bug">
         <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 -960 960 960" width="24" fill="currentColor">

@@ -17,4 +17,4 @@ Carte interactive du voyage, en français, anglais et espagnol : https://yann-ro
 - **Une trace** : déposer le `.gpx` dans `assets/gpx/<trek|para|kite>/`, avec une vidéo `.mp4` (ou une photo `.jpeg` pour le kite) du même nom, l'ajouter à la liste dans `assets/js/main.js`, puis `make tracks` et commiter `assets/json/tracks.json`
 - **Une photo** : dans `assets/images/`, puis `make thumbs` et commiter `assets/thumbs/`
 - **Un pays** : créer ses deux fichiers JSON et l'ajouter dans `assets/js/countries.js`
-- **Une page** : `assets/subpages/`, puis `subpage_path` dans l'étape
+- **Une page** : `assets/subpages/`, puis `subpage_path` dans l'étape et une entrée dans `_data/recits.yml`

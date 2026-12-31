@@ -1,0 +1,13 @@
+<nav class="stories">
+    <h2><span class="lang-fr">D'autres récits</span><span class="lang-en">More stories</span><span class="lang-es">Más relatos</span></h2>
+    <div class="stories-list">
+        {% for story in site.data.recits %}
+        {% unless page.url contains story.page %}
+        <a href="{{ story.page | prepend: '/assets/subpages/' | append: '.html' | relative_url }}">
+            <img src="{{ story.photo | relative_url }}" alt="" loading="lazy">
+            {{ story.titre }}
+        </a>
+        {% endunless %}
+        {% endfor %}
+    </div>
+</nav>

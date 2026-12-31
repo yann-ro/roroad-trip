@@ -82,8 +82,25 @@ document.addEventListener('error', e => {
     if (e.target.tagName === 'IMG') e.target.style.visibility = 'hidden';
 }, true);
 
+// Barre de progression en haut des pages de récit
+function initReadingProgress() {
+    if (!document.querySelector('.post-content')) return;
+
+    const bar = document.createElement('div');
+    bar.className = 'reading-progress';
+    document.body.append(bar);
+
+    const update = () => {
+        const scrollable = document.documentElement.scrollHeight - innerHeight;
+        bar.style.transform = `scaleX(${scrollable > 0 ? scrollY / scrollable : 0})`;
+    };
+    addEventListener('scroll', update, { passive: true });
+    update();
+}
+
 document.addEventListener('DOMContentLoaded', () => {
     renderLanguage();
+    initReadingProgress();
     window.addEventListener('languageChanged', renderLanguage);
 
     document.querySelectorAll('.lang-btn').forEach(btn => {
