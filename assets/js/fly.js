@@ -8,7 +8,7 @@ export function flyToMarker(map, marker, zoom, duration = 2) {
     const lift = Math.min(200, map.getSize().y * 0.28);
     const center = map.unproject(map.project(marker.getLatLng(), zoom).subtract([0, lift]), zoom);
 
-    return fly(map, duration, () => map.flyTo(center, zoom, { duration }), () => map.setView(center, zoom, { animate: false }))
+    return fly(map, () => map.flyTo(center, zoom, { duration }), () => map.setView(center, zoom, { animate: false }))
         .then(arrived => {
             if (arrived) marker.openPopup();
             return arrived;
@@ -17,11 +17,11 @@ export function flyToMarker(map, marker, zoom, duration = 2) {
 
 export function flyToBounds(map, bounds, maxZoom = 13) {
     const options = { maxZoom, padding: [60, 60] };
-    return fly(map, 2, () => map.flyToBounds(bounds, { ...options, duration: 2 }), () => map.fitBounds(bounds, { ...options, animate: false }));
+    return fly(map, () => map.flyToBounds(bounds, { ...options, duration: 2 }), () => map.fitBounds(bounds, { ...options, animate: false }));
 }
 
 // Résout true à l'arrivée, false si un autre déplacement a pris le relais
-function fly(map, duration, animated, instant) {
+function fly(map, animated, instant) {
     const flight = ++lastFlight;
     map.closePopup();
 
@@ -32,7 +32,7 @@ function fly(map, duration, animated, instant) {
             return;
         }
         animated();
-        setTimeout(() => resolve(flight === lastFlight), duration * 1000 + 100);
+        map.once('moveend', () => resolve(flight === lastFlight));
     });
 }
 

@@ -35,16 +35,16 @@ layout: home
 
 <div id="map">
 
-<a href="assets/subpages/chiffres.html" title="Le voyage en chiffres" aria-label="Le voyage en chiffres" class="side-link to-click" style="bottom: 41vh;">📊</a>
+<a href="assets/subpages/chiffres.html" title="Le voyage en chiffres" aria-label="Le voyage en chiffres" class="side-link to-click" style="--rank: 3">📊</a>
 
-<a href="assets/subpages/galerie.html" title="Galerie" aria-label="Galerie" class="side-link to-click" style="bottom: 29vh;">📸</a>
+<a href="assets/subpages/galerie.html" title="Galerie" aria-label="Galerie" class="side-link to-click" style="--rank: 2">📸</a>
 
-<a href="assets/subpages/dans-ma-valise.html" target="_self" title="dans ma valise" style="position: fixed; left: 1%; bottom: 17vh; z-index: 10000;border-radius: 60%; border: 3px solid #ffffff; background-color: rgba(255,255,255,0.4);">
-<img src="assets/images/valise/sac-rando.png" alt="Dans ma valise" class="to-click" style="height: 10vh">
+<a href="assets/subpages/dans-ma-valise.html" target="_self" title="dans ma valise" class="side-link" style="--rank: 1">
+<img src="assets/images/valise/sac-rando.png" alt="Dans ma valise" class="to-click">
 </a>
 
-<a href="assets/subpages/next-steps.html" target="_self" title="next steps" style="position: fixed; left: 1%; bottom: 5vh; z-index: 10000;border-radius: 50%; border: 3px solid #ffffff; background-color: rgba(255,255,255,0.4);">
-<img src="assets/images/ns-line.png" alt="Next steps" class="to-click" style="height: 8vh; width:10vh">
+<a href="assets/subpages/next-steps.html" target="_self" title="next steps" class="side-link" style="--rank: 0">
+<img src="assets/images/ns-line.png" alt="Next steps" class="to-click">
 </a>
 
 <span style="position: fixed; left: 60vw; transform: translateX(-100%); bottom: 10vh; z-index: 10000">

@@ -70,6 +70,7 @@ body {
 
 /* Autres récits, en bas de page */
 .stories {
+    width: 100%;
     max-width: 960px;
     margin: 40px auto 0;
     padding: 0 20px 150px;

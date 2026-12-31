@@ -1,3 +1,9 @@
+/* Place réservée : la popup a sa taille définitive avant le chargement de la vidéo */
+.track-card video {
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+}
+
 /* Profil d'altitude des traces */
 .track-profile {
     display: flex;

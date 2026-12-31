@@ -125,13 +125,15 @@
     transform: scale(1.35);
 }
 
-/* Liens ronds à gauche, au-dessus du sac et de "Next steps" */
+/* Liens ronds à gauche, empilés depuis le bas (--rank) */
 .side-link {
+    --size: calc(10vh + 6px);
     position: fixed;
     left: 1%;
+    bottom: calc(5vh + var(--rank) * (var(--size) + 1.2vh));
     z-index: 10000;
-    width: calc(10vh + 6px);
-    height: calc(10vh + 6px);
+    width: var(--size);
+    height: var(--size);
     box-sizing: border-box;
     display: flex;
     align-items: center;
@@ -139,12 +141,21 @@
     border: 3px solid white;
     border-radius: 50%;
     background-color: rgba(255, 255, 255, 0.4);
-    font-size: 5vh;
+    font-size: calc(var(--size) / 2);
     text-decoration: none;
     transition: transform 0.3s ease;
 }
 
+.side-link img {
+    max-height: 100%;
+}
+
 @media (max-width: 700px) {
+    .side-link {
+        --size: 46px;
+        left: 5px;
+    }
+
     .trip-player {
         left: 56px;
         right: 8px;
