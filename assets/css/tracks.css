@@ -1,0 +1,35 @@
+/* Profil d'altitude des traces */
+.track-profile {
+    display: flex;
+    gap: 8px;
+    margin: 8px 0 0;
+}
+
+.track-profile svg {
+    flex: 1;
+    min-width: 0;
+    height: 60px;
+    overflow: visible;
+}
+
+.track-profile polygon {
+    fill: #ff7800;
+    opacity: 0.15;
+}
+
+.track-profile polyline {
+    fill: none;
+    stroke: #ff7800;
+    stroke-width: 2;
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+}
+
+.track-profile figcaption {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-size: 11px;
+    color: #555;
+    white-space: nowrap;
+}

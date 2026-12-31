@@ -11,6 +11,7 @@ ROOT = File.expand_path("..", __dir__)
 OUTPUT = File.join(ROOT, "assets/json/tracks.json")
 MEDIA_EXT = { "kite" => ".jpeg" }.freeze # les autres dossiers utilisent .mp4
 TOLERANCE_M = 4.0
+PROFILE_SIZE = 80
 EARTH_RADIUS_M = 6_371_000
 RAD = Math::PI / 180
 
@@ -51,6 +52,22 @@ def simplify(points)
   points.select.with_index { |_, i| keep[i] }
 end
 
+# Altitude moyenne sur PROFILE_SIZE tronçons de même longueur
+def elevation_profile(points)
+  travelled = 0
+  steps = [0] + points.each_cons(2).map { |a, b| travelled += distance(a, b) }
+  return if travelled.zero?
+
+  buckets = Array.new(PROFILE_SIZE) { [] }
+  points.zip(steps).each do |point, step|
+    buckets[[(step / travelled * PROFILE_SIZE).floor, PROFILE_SIZE - 1].min] << point[2] if point[2]
+  end
+  return if buckets[0].empty?
+
+  last = nil
+  buckets.map { |values| last = values.empty? ? last : (values.sum / values.size).round }
+end
+
 def summarize(path)
   doc = Nokogiri::XML(File.read(path)).remove_namespaces!
   points = doc.xpath("//trkpt | //rtept").map do |pt|
@@ -82,8 +99,9 @@ def summarize(path)
       distanceM: meters.round, elevationGainM: gain.round, elevationLossM: loss.round,
       durationS: seconds, maxAltitudeM: elevations.max&.round, minAltitudeM: elevations.min&.round
     },
+    profile: path.include?("/kite/") ? nil : elevation_profile(points),
     coordinates: simplify(points.map { |p| p.first(2) }).map { |lat, lon| [lat.round(5), lon.round(5)] }
-  }
+  }.compact
 end
 
 if $PROGRAM_NAME == __FILE__

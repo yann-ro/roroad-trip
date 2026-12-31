@@ -1,4 +1,5 @@
 import { loadJsonFiles } from './data.js';
+import { renderProfile } from './profile.js';
 
 const LABELS = {
     fr: { distance: 'Distance', duration: 'Durée', speed: 'Vitesse moyenne', knots: 'nds', maxAlt: 'Altitude max', minAlt: 'Altitude min', trek: 'Trek', kite: 'Kite', para: 'Parapente' },
@@ -45,7 +46,7 @@ export class GpxManager {
             if (track.coordinates.length < 2) return null;
 
             const media = track.media ? { ...this.getMediaSource(gpxUrl), url: track.media } : null;
-            const content = () => this.createTooltipContent(track.title, track.stats, media, LABELS[SiteLang.get()]);
+            const content = () => this.createTooltipContent(track.title, track.stats, media, LABELS[SiteLang.get()], renderProfile(track.profile));
 
             const polyline = L.polyline(track.coordinates, options);
             if (IS_TOUCH) {
@@ -57,6 +58,7 @@ export class GpxManager {
             polyline.on('mouseover', () => polyline.setStyle({ weight: options.weight + 3 }));
             polyline.on('mouseout', () => polyline.setStyle({ weight: options.weight }));
 
+            polyline.gpxUrl = gpxUrl;
             polyline.addTo(this.layerGroup);
             return polyline;
         } catch (error) {
@@ -199,14 +201,15 @@ export class GpxManager {
 }
 
 export class GpxTrek extends GpxManager {
-    createTooltipContent(title, stats, media, labels) {
+    createTooltipContent(title, stats, media, labels, profile) {
         const speed = this.averageSpeed(stats);
 
         return this.renderCard(`🥾 ${labels.trek} — ${title}`, '#ff7800', media, title, [
             this.distanceLine(stats, labels),
             `📈 D+/D- : <b>+${stats.elevationGainM} m/-${stats.elevationLossM} m</b>`,
             this.durationLine(stats, labels),
-            speed && `🥾 ${labels.speed} : <b>${speed.toFixed(1)} km/h</b>`
+            speed && `🥾 ${labels.speed} : <b>${speed.toFixed(1)} km/h</b>`,
+            profile
         ]);
     }
 }
@@ -239,13 +242,14 @@ export class GpxPara extends GpxManager {
         return { color: '#f029df', weight: 4, ...options };
     }
 
-    createTooltipContent(title, stats, media, labels) {
+    createTooltipContent(title, stats, media, labels, profile) {
         return this.renderCard(`🪂 ${labels.para} — ${title}`, '#f029df', media, title, [
             this.distanceLine(stats, labels),
             `📉 D- : <b>-${stats.elevationLossM} m</b>`,
             stats.maxAltitudeM !== null && `🏔️ ${labels.maxAlt} : <b>${stats.maxAltitudeM} m</b>`,
             stats.minAltitudeM !== null && `🛬 ${labels.minAlt} : <b>${stats.minAltitudeM} m</b>`,
-            this.durationLine(stats, labels)
+            this.durationLine(stats, labels),
+            profile
         ]);
     }
 }
