@@ -1,14 +1,16 @@
 ---
 title: Treehouse Kitecamp<br>Jericoacoara, Brazil 🇧🇷
-banner: assets/images/brazil/.jpeg
+banner: assets/images/brazil/treehouse-house.jpeg
 banner_offset: 55%
 layout: markdown
 track_id: 
 ---
 
+{% comment %} Logo à remettre quand l'image existera
 <div style="position: absolute; top: 15%; right: 0; width: 30vw;">
   <img src="/roroad-trip/assets/images/brazil/.png" alt="Description of image">
 </div>
+{% endcomment %}
 
 <div style="text-align: center;align-items: center;">
   <a href="https://www.instagram.com/treehousekitecampjericoacoara/">
@@ -19,6 +21,7 @@ track_id:
   </a>
 </div>
 
+{% comment %} Vidéo à remettre quand le lien YouTube sera choisi
 <div class="video-circle-container">
   <iframe 
     width="685" 
@@ -31,7 +34,7 @@ track_id:
     allowfullscreen>
   </iframe>
 </div>
-
+{% endcomment %}
 
 # <span class="lang-fr">Le volontariat</span><span class="lang-en">Volunteering</span><span class="lang-es">El voluntariado</span>
 
