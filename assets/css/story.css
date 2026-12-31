@@ -10,6 +10,12 @@ body {
     font-weight: 400;
 }
 
+.title-icon {
+    height: 1.8em;
+    margin-left: 0.15em;
+    vertical-align: middle;
+}
+
 .post-content h1 {
     margin-top: 2.2em;
 }

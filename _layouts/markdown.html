@@ -367,6 +367,7 @@
                 {%- if page.titles -%}
                 {%- for title in page.titles -%}<span class="lang-{{ title[0] }}">{{ title[1] }}</span>{%- endfor -%}
                 {%- else -%}{{ page.title }}{%- endif -%}
+                {%- if page.icon %} <img src="{{ page.icon | relative_url }}" alt="" class="title-icon">{% endif %}
             </h1>
         </header>
         {% endunless %}

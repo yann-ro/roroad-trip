@@ -35,9 +35,13 @@ layout: home
 
 <div id="map">
 
-<a href="assets/subpages/chiffres.html" title="Le voyage en chiffres" aria-label="Le voyage en chiffres" class="side-link to-click" style="--rank: 3">📊</a>
+<a href="assets/subpages/chiffres.html" title="Le voyage en chiffres" aria-label="Le voyage en chiffres" class="side-link" style="--rank: 3">
+<img src="assets/images/icone-chiffres.webp" alt="" class="to-click">
+</a>
 
-<a href="assets/subpages/galerie.html" title="Galerie" aria-label="Galerie" class="side-link to-click" style="--rank: 2">📸</a>
+<a href="assets/subpages/galerie.html" title="Galerie" aria-label="Galerie" class="side-link" style="--rank: 2">
+<img src="assets/images/icone-galerie.webp" alt="" class="to-click">
+</a>
 
 <a href="assets/subpages/dans-ma-valise.html" target="_self" title="dans ma valise" class="side-link" style="--rank: 1">
 <img src="assets/images/valise/sac-rando.png" alt="Dans ma valise" class="to-click">
