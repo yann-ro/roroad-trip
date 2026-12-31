@@ -11,13 +11,13 @@
         ],
         "image": "assets/images/colombia/carta-street.jpeg",
         "description": {
-            "fr": "2j dans le port colombien ! Au programme: matchs de foot, trouver le maillot edition 100ans, se reposer",
+            "fr": "2j dans le port colombien ! Au programme: matchs de foot, trouver le maillot édition 100ans, se reposer",
             "en": "2 days in Colombian port city! Program: football matches, finding centenary edition jersey, resting.",
             "es": "¡2 días en el puerto colombiano! Plan: ver fútbol, buscar la camiseta edición 100 años y descansar."
         },
         "transport": "bus",
         "transport_description": {
-            "fr": "17h de bus de nuit: on commence à devenir rodé. Pull anti-clim, coussin oreillé et liseuse chargée.",
+            "fr": "17h de bus de nuit: on commence à devenir rodé. Pull anti-clim, coussin oreiller et liseuse chargée.",
             "en": "17h overnight bus: getting used to it. AC sweater, pillow and charged e-reader.",
             "es": "17h de autobús nocturno: ya somos expertos. Jersey para el A/C, almohada y e-reader cargado."
         },
@@ -61,13 +61,13 @@
         ],
         "image": "assets/images/colombia/cocuy.jpeg",
         "description": {
-            "fr": "Accompagné de 3j à gambader dans le parc national! Premier jour une petite rando jusqu'au lac et ensuite rando sur 2 jour du village del Cocuy à Güicán",
+            "fr": "3j à gambader dans le parc national! Premier jour une petite rando jusqu'au lac et ensuite rando sur 2 jours du village del Cocuy à Güicán",
             "en": "3 days exploring the National Park! Day 1 hike to lake, then 2-day trek from El Cocuy village to Güicán.",
             "es": "¡3 días recorriendo el Parque Nacional! Día 1 caminata a la laguna, luego trek de 2 días desde el pueblo del Cocuy hasta Güicán."
         },
         "transport": "bus",
         "transport_description": {
-            "fr": "25h de bus ☠️ MAIS très beau paysages. Prochaine fois il faudra penser au cable jack pour voir les films du bus!",
+            "fr": "25h de bus ☠️ MAIS très beaux paysages. Prochaine fois il faudra penser au câble jack pour voir les films du bus!",
             "en": "25h bus ride ☠️ BUT stunning scenery. Next time remember aux cable for bus movies!",
             "es": "25h de autobús ☠️ PERO paisajes preciosos. ¡La próxima vez llevar cable de audio para las películas!"
         },
@@ -86,7 +86,7 @@
         ],
         "image": "assets/images/colombia/medellin.gif",
         "description": {
-            "fr": "💃 4/5 jour dans cette ville immense: objectif voir France-Maroc et découvrir les environs. Arrivé à l'hostel bondé de français pour supporter le mondial. Le groupe se fait facilement et on en profite pour profiter des soirées locales (en vrai on est allé à une soirée house donc pas vraiment)",
+            "fr": "💃 4/5 jours dans cette ville immense: objectif voir France-Maroc et découvrir les environs. Arrivé à l'hostel bondé de Français pour supporter le mondial. Le groupe se fait facilement et on en profite pour profiter des soirées locales (en vrai on est allé à une soirée house donc pas vraiment)",
             "en": "💃 Day 4/5 in this massive city: the goal is to watch France vs. Morocco and explore the surrounding area. Arrived at the hostel, packed with French people cheering for the World Cup. Easy to form a group, and we make the most of it by hitting up the local nightlife (well, we actually went to a house party, so not really).",
             "es": "💃 Día 4/5 en esta ciudad inmensa: el objetivo es ver el Francia-Marruecos y descubrir los alrededores. Llegada al hostel, lleno a reventar de franceses animando en el Mundial. Se hace grupo fácilmente y aprovechamos para disfrutar de la fiesta local (en realidad fuimos a una fiesta house, así que tampoco tanto)."
         },
@@ -110,7 +110,7 @@
         ],
         "image": "assets/images/colombia/salento.jpeg",
         "description": {
-            "fr": "L'espagne nous met 2-0 on est pas au top.. Je n'ai quasiment pas rencontré de backpackers espagnols mais ce jour là ils ont apparu tels les champignons après la fine pluie (petite rage sur le moment)",
+            "fr": "L'Espagne nous met 2-0 on est pas au top.. Je n'ai quasiment pas rencontré de backpackers espagnols mais ce jour-là ils sont apparus tels les champignons après la fine pluie (petite rage sur le moment)",
             "en": "Spain is beating us 2-0, we're not looking great.. I barely met any Spanish backpackers, yet that day they popped up like mushrooms after a light rain (low-key annoyed in the moment)",
             "es": "España nos va ganando 2-0, no estamos a tope.. Apenas me he cruzado con backpackers españoles, pero ese día salieron como setas tras la lluvia fina (un poco de rabia en el momento)"
         },
@@ -124,7 +124,7 @@
     },
     {
         "name": {
-            "fr": "Calí 🇨🇴",
+            "fr": "Cali 🇨🇴",
             "en": "Cali 🇨🇴",
             "es": "Cali 🇨🇴"
         },
@@ -134,7 +134,7 @@
         ],
         "image": "assets/images/colombia/cali.jpeg",
         "description": {
-            "fr": "Fraichement arrivé dans la ville pour le jour de la finale espagne vs. argentine. Un peu bougon, je skip la ville en ne restant qu'une nuit. L'idée d'aller me changer les idées en faisant de la montagne en ecuateur m'enchante plus que de rester dans une ville. Un peu dommage, je passe à côté des cours de salsa et des soirées de danse qui font la renommée de la ville. (promis je me rattraperai plus tard)",
+            "fr": "Fraichement arrivé dans la ville pour le jour de la finale Espagne vs. Argentine. Un peu bougon, je skip la ville en ne restant qu'une nuit. L'idée d'aller me changer les idées en faisant de la montagne en Équateur m'enchante plus que de rester dans une ville. Un peu dommage, je passe à côté des cours de salsa et des soirées de danse qui font la renommée de la ville. (promis je me rattraperai plus tard)",
             "en": "Freshly arrived in town on the day of the Spain vs. Argentina final. A bit grumpy, I'm skipping the city and only staying one night. The idea of clearing my head in the mountains of Ecuador excites me way more than hanging around a city. Kind of a bummer missing out on the salsa classes and dance nights the city is famous for. (I promise I'll make up for it later)",
             "es": "Recién llegado a la ciudad el día de la final España vs. Argentina. Un poco gruñón, me salto la ciudad quedándome solo una noche. La idea de despejarme haciendo montaña en Ecuador me motiva mucho más que quedarme en una ciudad. Una pena perderme las clases de salsa y las noches de baile que dan fama a la ciudad. (prometo recuperarlo más adelante)"
         },

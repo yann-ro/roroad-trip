@@ -11,13 +11,13 @@
         ],
         "image": "assets/images/panama/bocas.jpeg",
         "description": {
-            "fr": "5j dans l'archipelle",
+            "fr": "5j dans l'archipel",
             "en": "5 days in the archipelago",
             "es": "5 días en el archipiélago"
         },
         "transport": "bus",
         "transport_description": {
-            "fr": "bus de nuit: très technique, arrivée à panama à 3h30 du matin. Je finis l'appel de la forêt en attendant l'ouverture du métro.",
+            "fr": "bus de nuit: très technique, arrivée à Panama à 3h30 du matin. Je finis L'Appel de la forêt en attendant l'ouverture du métro.",
             "en": "night bus: tricky, arrived in Panama City at 3:30 AM. Finishing 'The Call of the Wild' while waiting for subway to open.",
             "es": "autobús nocturno: técnico, llegada a Panamá a las 3:30 AM. Terminando 'La llamada de la selva' esperando a que abra el metro."
         },
@@ -35,7 +35,7 @@
         ],
         "image": "assets/images/panama/panama-city.jpeg",
         "description": {
-            "fr": "2 nuits en attendant le départ en bateau !! J'ai vraiment pas trop aimé la ville.. tout le monde claxonne vraiment tout le temps, que des gros suv pas facile de marcher.. Bonus visite du canal un peu décevante on voit pas grand chose ! aller la suite !!",
+            "fr": "2 nuits en attendant le départ en bateau !! J'ai vraiment pas trop aimé la ville.. tout le monde klaxonne vraiment tout le temps, que des gros SUV pas facile de marcher.. Bonus visite du canal un peu décevante on voit pas grand chose ! allez la suite !!",
             "en": "2 nights waiting for boat departure! Didn't really like the city... endless honking, big SUVs, hard to walk around.. Canal visit was a bit underwhelming. Next stop!!",
             "es": "¡2 noches esperando la salida en barco! No me gustó mucho la ciudad... bocinas todo el tiempo, SUVs gigantes, difícil caminar. La visita al canal algo decepcionante. ¡A lo siguiente!"
         },
@@ -59,13 +59,13 @@
         ],
         "image": "assets/images/panama/puerto-lindo.jpeg",
         "description": {
-            "fr": "Hopla on saute dans le bateau pour 6j!! Direction carthagène avec un stop aux îles san blas.",
+            "fr": "Hopla on saute dans le bateau pour 6j!! Direction Carthagène avec un stop aux îles San Blas.",
             "en": "Hopping onto the boat for 6 days!! Heading to Cartagena with San Blas islands stop.",
             "es": "¡Al barco 6 días! Rumbo a Cartagena con escala en las islas San Blas."
         },
         "transport": "voilier",
         "transport_description": {
-            "fr": "Petite croisière sur 6j. La petite zone de terre entre le Panama et la colombie (le détroit de Darien) est connu pour être une zone sans routes, seulement des forêts fréquentées par les narcotrafficants. Autant dire, assez infranchissage. C'est donc à bord d'un voilier que nous faisons la traversée.",
+            "fr": "Petite croisière sur 6j. La petite zone de terre entre le Panama et la Colombie (le bouchon du Darién) est connue pour être une zone sans routes, seulement des forêts fréquentées par les narcotrafiquants. Autant dire, assez infranchissable. C'est donc à bord d'un voilier que nous faisons la traversée.",
             "en": "6-day sailboat trip. The land gap between Panama and Colombia (Darien Gap) has no roads, just jungle. Quite impassable by land, so crossing by sailboat is the way.",
             "es": "Crucero de 6 días. La franja de tierra entre Panamá y Colombia (Tapón del Darién) no tiene carreteras, solo selva. Imposible ir por tierra, así que cruzamos en velero."
         },

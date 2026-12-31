@@ -12,7 +12,7 @@
         "icon": "palette",
         "image": "assets/images/brazil/salvador-tag.jpeg",
         "description": {
-            "fr": "J'adore ce tag: le style, la taille les couleurs, tout est trop beau",
+            "fr": "J'adore ce tag: le style, la taille, les couleurs, tout est trop beau",
             "en": "I love this tag: the style, the size, the colors, everything is so sick",
             "es": "Me encanta este tag: el estilo, el tamaño, los colores, todo está guapísimo"
         }
@@ -66,9 +66,9 @@
         "icon": "",
         "image": "assets/images/brazil/fortaleza-festival.gif",
         "description": {
-            "fr": "Fortaleza est en fête et ce soir c'est concert gratuit dans la ville. Acoompagné de Rebecca 🇫🇷, Joao 🇧🇷 et Alexandre 🇧🇷 on profite du bon son (en deuxième partie)!",
-            "en": "Fortaleza is in full party mode and tonight there's a free concert in town. Hanging out with Rebecca 🇫🇷, João 🇧🇷, and Alexandre 🇧🇷, enjoying some good tunes (for the second half)!",
-            "es": "Fortaleza está de fiesta y esta noche hay concierto gratis en la ciudad. Acompañado de Rebecca 🇫🇷, João 🇧🇷 y Alexandre 🇧🇷, ¡disfrutando de buena música (en la segunda parte)!"
+            "fr": "Fortaleza est en fête et ce soir c'est concert gratuit dans la ville. Accompagné de Rebecca 🇫🇷, Joao 🇧🇷 et Alessandre 🇧🇷 on profite du bon son (en deuxième partie)!",
+            "en": "Fortaleza is in full party mode and tonight there's a free concert in town. Hanging out with Rebecca 🇫🇷, João 🇧🇷, and Alessandre 🇧🇷, enjoying some good tunes (for the second half)!",
+            "es": "Fortaleza está de fiesta y esta noche hay concierto gratis en la ciudad. Acompañado de Rebecca 🇫🇷, João 🇧🇷 y Alessandre 🇧🇷, ¡disfrutando de buena música (en la segunda parte)!"
         }
     },
     {
@@ -102,7 +102,7 @@
         "icon": "",
         "image": "assets/images/brazil/fortaleza-futbol.gif",
         "description": {
-            "fr": "Victore de fortaleza 2-0 à domicile pour signer le retour en serie A 🥳 Autant dire que l'aftermatch c'était fou 🔥",
+            "fr": "Victoire de Fortaleza 2-0 à domicile pour signer le retour en Série A 🥳 Autant dire que l'aftermatch c'était fou 🔥",
             "en": "Fortaleza wins 2-0 at home to seal their return to Serie A 🥳 Needless to say, the post-match party was insane 🔥",
             "es": "Victoria de Fortaleza 2-0 en casa para sellar el regreso a la Serie A 🥳 Sobra decir que el pospartido fue una locura 🔥"
         }
@@ -138,7 +138,7 @@
         "icon": "",
         "image": "assets/images/brazil/salvador-superkitchen.jpeg",
         "description": {
-            "fr": "Fraîchement arrivé dans l'hostel je tombe nez-à-nez avec ce chef d'oeuvre. J'exagère légèrement mais j'ai trouvé ce paneau de bois très simple mais une très belle façon d'exhiber sa collections de casseroles.",
+            "fr": "Fraîchement arrivé dans l'hostel je tombe nez à nez avec ce chef-d'œuvre. J'exagère légèrement mais j'ai trouvé ce panneau de bois très simple mais une très belle façon d'exhiber sa collection de casseroles.",
             "en": "Freshly arrived at the hostel, I come face-to-face with this masterpiece. Okay, maybe I'm exaggerating slightly, but I found this super simple wooden board to be a really cool way to show off a collection of pots and pans.",
             "es": "Recién llegado al hostel me topo cara a cara con esta obra maestra. Exagero un poco, pero me pareció que este panel de madera tan sencillo era una forma muy bonita de exhibir su colección de ollas y sartenes."
         }
@@ -246,7 +246,7 @@
         "icon": "",
         "image": "assets/images/brazil/jeri-caipi.jpeg",
         "description": {
-            "fr": "Que ce soit au citron ou au fruit de la passion, 2 pour le prix d'un pour la maudique somme de 2.5€",
+            "fr": "Que ce soit au citron ou au fruit de la passion, 2 pour le prix d'un pour la modique somme de 2.5€",
             "en": "Whether lemon or passion fruit, 2 for the price of 1 for the whopping sum of €2.50",
             "es": "Ya sea de limón o de maracuyá, 2 por el precio de 1 por la módica suma de 2,50 €"
         }
@@ -264,7 +264,7 @@
         "icon": "",
         "image": "assets/images/brazil/jeri-noel.jpeg",
         "description": {
-            "fr": "Tous les préparatifs de noel se font, et la ville revet tout plein d'illuminations et de décorations de noel ! 🎄",
+            "fr": "Tous les préparatifs de Noël se font, et la ville revêt tout plein d'illuminations et de décorations de Noël ! 🎄",
             "en": "All the Christmas preparations are underway, and the town is covered in tons of Christmas lights and decorations! 🎄",
             "es": "Ya están todos los preparativos de Navidad y el pueblo se llena de luces y adornos navideños por todas partes. 🎄"
         }

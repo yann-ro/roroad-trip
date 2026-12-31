@@ -55,7 +55,7 @@
     },
     {
         "name": {
-            "fr": "Mexique 🇲🇽 - Korea 🇰🇷",
+            "fr": "Mexique 🇲🇽 - Corée 🇰🇷",
             "en": "Mexico 🇲🇽 - Korea 🇰🇷",
             "es": "México 🇲🇽 - Corea 🇰🇷"
         },
@@ -66,7 +66,7 @@
         "icon": "sports_soccer",
         "image": "assets/images/colombia/cartagena-foot-mexique.jpeg",
         "description": {
-            "fr": "Direction le match de foot! Avec les compagnons du bateau: Stephan 🇩🇪x🇲🇽 and Sally 🇬🇧",
+            "fr": "Direction le match de foot! Avec les compagnons du bateau: Stephan 🇩🇪x🇲🇽 et Sally 🇬🇧",
             "en": "Off to watch the football match! With boat mates: Stephan 🇩🇪x🇲🇽 and Sally 🇬🇧",
             "es": "¡Camino al partido de fútbol! Con los compañeros del barco: Stephan 🇩🇪x🇲🇽 y Sally 🇬🇧"
         }
@@ -84,7 +84,7 @@
         "icon": "paragliding",
         "image": "assets/images/colombia/sangil-parapente.jpeg",
         "description": {
-            "fr": "Ca court entre les colines pour apprendre à gonfler puis voler en parapente! Tout ça sous les instructions de Sergio!",
+            "fr": "Ça court entre les colines pour apprendre à gonfler puis voler en parapente! Tout ça sous les instructions de Sergio!",
             "en": "Running around hills to practice wing inflation and paraglide! All under Sergio's instruction!",
             "es": "¡Corriendo por las colinas para aprender a inflar y volar en parapente! ¡Todo bajo las instrucciones de Sergio!"
         }
@@ -102,7 +102,7 @@
         "icon": "paragliding",
         "image": "assets/images/colombia/bucaramanga-parapente.jpeg",
         "description": {
-            "fr": "J'enchaîne les décollages/atterissage sur des vols de 3min au dessus de Bucaramanga. Toujours sous la supervisionde Sergio et del Chino.",
+            "fr": "J'enchaîne les décollages/atterrissages sur des vols de 3min au-dessus de Bucaramanga. Toujours sous la supervision de Sergio et del Chino.",
             "en": "Chaining take-offs/landings on 3-minute flights over Bucaramanga. Guided by Sergio and El Chino.",
             "es": "Encadenando despegues y aterrizajes en vuelos de 3 min sobre Bucaramanga. Bajo la supervisión de Sergio y El Chino."
         }
@@ -210,7 +210,7 @@
         "icon": "sports_soccer",
         "image": "assets/images/colombia/sangil-colombie-portugal.gif",
         "description": {
-            "fr": "Bruit de fou, les colombiens transforment le centre commercial en chaudron!",
+            "fr": "Bruit de fou, les Colombiens transforment le centre commercial en chaudron!",
             "en": "Insane noise, Colombians turned the mall into a stadium cauldron!",
             "es": "¡Ambiente increíble, los colombianos convirtieron el centro comercial en una caldera!"
         }
@@ -282,7 +282,7 @@
         "icon": "house",
         "image": "assets/images/colombia/barichara-maison.jpeg",
         "description": {
-            "fr": "Elu plus beau village de Colombie!!",
+            "fr": "Élu plus beau village de Colombie!!",
             "en": "Voted most beautiful village in Colombia!!",
             "es": "¡Votado el pueblo más bonito de Colombia!"
         }
@@ -480,7 +480,7 @@
         "icon": "thumb_up",
         "image": "assets/images/colombia/cocuy-leteria.jpeg",
         "description": {
-            "fr": "Ici la leteria passe 2 fois pas jour pour récupérer le lait que produisent les bergers chaque jours! Il reste un peu de place donc c'est aussi un transport en commun pour les humains comme pour les moutons",
+            "fr": "Ici la lechetería passe 2 fois par jour pour récupérer le lait que produisent les bergers chaque jour! Il reste un peu de place donc c'est aussi un transport en commun pour les humains comme pour les moutons",
             "en": "The milk truck comes twice a day to collect fresh milk from local shepherds! With spare space left, it doubles as public transport for humans and sheep alike",
             "es": "¡La lechería pasa 2 veces al día a recoger la leche de los pastores! Con sitio de sobra, funciona como transporte público para personas y ovejas"
         }
@@ -588,7 +588,7 @@
         "icon": "",
         "image": "assets/images/colombia/cowboy.jpeg",
         "description": {
-            "fr": "Je revets les habits de fermier du coin! Marco un berger très fier des nombreuses médailles de ses bêtes nous présente l'histoire de son Hacienda!",
+            "fr": "Je revêts les habits de fermier du coin! Marco, un berger très fier des nombreuses médailles de ses bêtes, nous présente l'histoire de son Hacienda!",
             "en": "Dressed in local farmer clothes! Marco, a shepherd proud of his livestock's medals, shows us around his Hacienda!",
             "es": "¡Me viste como granjero local! Marco, un pastor muy orgulloso de las medallas de su ganado, nos cuenta la historia de su Hacienda."
         }
@@ -660,7 +660,7 @@
         "icon": "sports_soccer",
         "image": "assets/images/colombia/guican-foot-colombie-suisse.jpeg",
         "description": {
-            "fr": "Le match est nul (colombie-suisse)",
+            "fr": "Le match est nul (Colombie-Suisse)",
             "en": "Dull match (Colombia-Switzerland)",
             "es": "Partido aburrido (Colombia-Suiza)"
         }
@@ -822,7 +822,7 @@
         "icon": "hiking",
         "image": "assets/images/colombia/nevados-copains.jpeg",
         "description": {
-            "fr": "Randonnée x bivouac au coeur du parc national de los Nevados",
+            "fr": "Randonnée x bivouac au cœur du parc national de los Nevados",
             "en": "Hike & bivouac in the heart of Los Nevados National Park",
             "es": "Senderismo y vivaque en el corazón del Parque Nacional Los Nevados"
         }

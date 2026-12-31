@@ -19,7 +19,7 @@
     },
     {
         "name": {
-            "fr": "Le plus beau stickers",
+            "fr": "Le plus beau sticker",
             "en": "The coolest sticker",
             "es": "La mejor pegatina"
         },
@@ -91,7 +91,7 @@
     },
     {
         "name": {
-            "fr": "Les lamas à punanti",
+            "fr": "Les lamas à Punanti",
             "en": "Llamas in Punanti",
             "es": "Las llamas en Punanti"
         },
@@ -127,7 +127,7 @@
     },
     {
         "name": {
-            "fr": "Ruccu Pichincha",
+            "fr": "Rucu Pichincha",
             "en": "Ruccu Pichincha",
             "es": "Rucu Pichincha"
         },
@@ -156,7 +156,7 @@
         "icon": "volcano",
         "image": "assets/images/ecuador/quito-ruccu-pichincha.jpeg",
         "description": {
-            "fr": "Marche depuis l'hostel Secret Garden x TéléferiQo x Intégral de los Pichinchas: 36km 3000d+, sacrée journée dans les pattes.",
+            "fr": "Marche depuis l'hostel Secret Garden x TéléferiQo x Intégrale des Pichinchas: 36km 3000d+, sacrée journée dans les pattes.",
             "en": "Hike from Secret Garden hostel x Teleferico x Integral de los Pichinchas: 36km 3000m elevation gain, huge day for the legs.",
             "es": "Caminata desde el hostel Secret Garden x Teleférico x Integral de los Pichinchas: 36km 3000m desnivel positivo, paliza para las piernas."
         }
@@ -264,7 +264,7 @@
         "icon": "directions_bike",
         "image": "assets/images/ecuador/quito-bike.gif",
         "description": {
-            "fr": "Les dimanches 60km de rues principales sont bloquées pour laisser les vélo circuler: un régal!!",
+            "fr": "Les dimanches 60km de rues principales sont bloquées pour laisser les vélos circuler: un régal!!",
             "en": "On Sundays 60km of main avenues are closed off for cyclists: pure bliss!!",
             "es": "Los domingos se cortan 60km de avenidas principales para las bicis: ¡una maravilla!"
         }
@@ -300,7 +300,7 @@
         "icon": "",
         "image": "assets/images/ecuador/quito-cerfvolant.gif",
         "description": {
-            "fr": "Tous le monde est dehors, foot, volley, cerf volant, basket: assez cool à regarder!",
+            "fr": "Tout le monde est dehors, foot, volley, cerf-volant, basket: assez cool à regarder!",
             "en": "Everyone is outside: football, volleyball, kites, basketball, really nice to watch!",
             "es": "Todo el mundo fuera: fútbol, voleibol, cometas, baloncesto... ¡muy divertido de ver!"
         }
@@ -354,7 +354,7 @@
         "icon": "pets",
         "image": "assets/images/ecuador/iliniza-dogo.gif",
         "description": {
-            "fr": "Deux dogos sortis d'une ferme nous ont suivi tout le long du chemin.",
+            "fr": "Deux dogos sortis d'une ferme nous ont suivis tout le long du chemin.",
             "en": "Two farm dogs followed us all the way up the path.",
             "es": "Dos perros de una granja nos siguieron por todo el camino."
         }
@@ -451,7 +451,7 @@
     },
     {
         "name": {
-            "fr": "Fous aux pieds bleus",
+            "fr": "Fous à pieds bleus",
             "en": "Blue-footed Boobies",
             "es": "Piqueros de patas azules"
         },
@@ -606,7 +606,7 @@
         "icon": "directions_walk",
         "image": "assets/images/ecuador/cajas-1.jpeg",
         "description": {
-            "fr": "Petite rando dans le parc national du Cajas. Fraichement arrivé à cuenca, Neev 🇮🇱 propose à moi et à Victor 🇫🇷 de faire le parc nationnal du Cajas avec lui. C'est parti, petit lacs et surtout longue discussions très intéressantes sur son pays. Très ouverts aux débats, il nous explique sa vision de son pays qui vire vers l'extrème. On ne refait pas le monde mais toujours intéressant d'avoir le point de vue de quelqu'un qui vit là-bas et qui s'oppose à son gouvernement.",
+            "fr": "Petite rando dans le parc national du Cajas. Fraichement arrivé à Cuenca, Neev 🇮🇱 propose à moi et à Victor 🇫🇷 de faire le parc national du Cajas avec lui. C'est parti, petits lacs et surtout longues discussions très intéressantes sur son pays. Très ouvert aux débats, il nous explique sa vision de son pays qui vire vers l'extrême. On ne refait pas le monde mais toujours intéressant d'avoir le point de vue de quelqu'un qui vit là-bas et qui s'oppose à son gouvernement.",
             "en": "Day hike in Cajas National Park. Freshly arrived in Cuenca, Neev 🇮🇱 invited Victor 🇫🇷 and me to join him in Cajas. Beautiful lakes and engaging discussions about his country's political situation. Great exchange of perspectives.",
             "es": "Caminata por el Parque Nacional Cajas. Recién llegado a Cuenca, Neev 🇮🇱 nos propone a Victor 🇫🇷 y a mí ir al parque. Preciosos lagos e interesantes debates sobre la situación de su país."
         }
@@ -624,7 +624,7 @@
         "icon": "directions_walk",
         "image": "assets/images/ecuador/cajas-2.jpeg",
         "description": {
-            "fr": "Victor, fervant militant engagé dans la propagande bretonne au travers de son voyage.",
+            "fr": "Victor, fervent militant engagé dans la propagande bretonne au travers de son voyage.",
             "en": "Victor, fiercely promoting Breton culture throughout his travels.",
             "es": "Victor, ferviente promotor de la cultura bretona durante su viaje."
         }
@@ -678,7 +678,7 @@
         "icon": "pets",
         "image": "assets/images/ecuador/loma-crocodile.gif",
         "description": {
-            "fr": "Objectif simple: des caïmans envahissent des pisciculture, il faut les capturer puis trouver un moyen efficace pour éviter qu'ils ne reviennent dans les bassins.",
+            "fr": "Objectif simple: des caïmans envahissent des piscicultures, il faut les capturer puis trouver un moyen efficace pour éviter qu'ils ne reviennent dans les bassins.",
             "en": "Simple goal: caimans invading fish farms need to be relocated and prevented from returning.",
             "es": "Misión sencilla: caimanes invadiendo piscifactorías; hay que capturarlos y evitar que vuelvan."
         }
@@ -696,7 +696,7 @@
         "icon": "eco",
         "image": "assets/images/ecuador/loma-digging.jpeg",
         "description": {
-            "fr": "Seconde mission consiste à creuser pour faire des bassins d'exhibition où les animaux aquatiquent peuvent être acceuillis (amphibiens, serpents,..)",
+            "fr": "La seconde mission consiste à creuser pour faire des bassins d'exhibition où les animaux aquatiques peuvent être accueillis (amphibiens, serpents,..)",
             "en": "Second mission: digging ponds for displaying aquatic fauna (amphibians, snakes, etc.)",
             "es": "Segunda misión: excavar estanques de exhibición para animales acuáticos (anfibios, serpientes, etc.)"
         }

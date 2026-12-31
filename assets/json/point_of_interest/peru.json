@@ -174,7 +174,7 @@
         "icon": "pets",
         "image": "assets/images/peru/mancora-turtle.jpeg",
         "description": {
-            "fr": "Petite tortue creuse un trou avec ses pattes arrières pour enfouir ses œufs.",
+            "fr": "Petite tortue creuse un trou avec ses pattes arrière pour enfouir ses œufs.",
             "en": "Little sea turtle digging a hole with her hind flippers to lay her eggs.",
             "es": "Pequeña tortuga cavando un nido con sus aletas traseras para enterrar sus huevos."
         }
@@ -318,7 +318,7 @@
         "icon": "hiking",
         "image": "assets/images/peru/huaraz-friends.jpeg",
         "description": {
-            "fr": "Après avoir couru tout le long de la rando pour avoir une chance d'avoir le dernier colectivo pour retourner à Huaraz l'heure. J'attends finalement 1h avec les amigos. Super cool jeune couple originaire de Lima et super curieux d'en savoir plus sur la vie en Europe et réciproquement. On planifie de revoir à Lima vu que l'on prend le meme bus de nuit.",
+            "fr": "Après avoir couru tout le long de la rando pour avoir une chance d'avoir le dernier colectivo pour retourner à Huaraz à l'heure, j'attends finalement 1h avec les amigos. Super cool jeune couple originaire de Lima et super curieux d'en savoir plus sur la vie en Europe et réciproquement. On planifie de se revoir à Lima vu que l'on prend le même bus de nuit.",
             "en": "After running the entire trail just to catch the last colectivo back to Huaraz on time, I ended up waiting an hour anyway with my new friends. A super cool young couple from Lima, super curious to learn about life in Europe, and vice versa! We're planning to meet up again in Lima since we're taking the same night bus.",
             "es": "Después de correr durante toda la caminata para alcanzar a tiempo el último colectivo de regreso a Huaraz, al final terminé esperando una hora con los amigos. Una pareja joven supermaja de Lima, muy curiosa por saber más sobre la vida en Europa y viceversa. Hemos quedado en volver a vernos en Lima, ya que cogemos el mismo autobús nocturno."
         }
@@ -397,7 +397,7 @@
     },
     {
         "name": {
-            "fr": "La reunion 🫶",
+            "fr": "La réunion 🫶",
             "en": "The reunion 🫶",
             "es": "La reunión 🫶"
         },
@@ -469,7 +469,7 @@
     },
     {
         "name": {
-            "fr": "Degustation 🍷",
+            "fr": "Dégustation 🍷",
             "en": "Degustation 🍷",
             "es": "Degustation 🍷"
         },
@@ -480,7 +480,7 @@
         "icon": "group",
         "image": "assets/images/peru/tacama-degustation.jpeg",
         "description": {
-            "fr": "Pas fachés avec la bouteille ces deux là!",
+            "fr": "Pas fâchés avec la bouteille ces deux-là!",
             "en": "Those two definitely aren't shy with the bottle!",
             "es": "¡Esos dos no le hacen ascos a la botella!"
         }
@@ -505,7 +505,7 @@
     },
     {
         "name": {
-            "fr": "Yannou a Tacama",
+            "fr": "Yannou à Tacama",
             "en": "Yannou at Tacama",
             "es": "Yannou en Tacama"
         },

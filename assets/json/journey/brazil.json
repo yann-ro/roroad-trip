@@ -17,7 +17,7 @@
         },
         "transport": "bus",
         "transport_description": {
-            "fr": "2 000km de bus 39h. Certain font de l'ultra trail, moi je fais de l'ultra bus, à chacun son everest. Au passage j'ai vu de très bon films ! Happy Yann :)",
+            "fr": "2 000km de bus 39h. Certains font de l'ultra trail, moi je fais de l'ultra bus, à chacun son Everest. Au passage j'ai vu de très bons films ! Happy Yann :)",
             "en": "2,000 km by bus, 39 hours. Some people do ultra trail running, I do ultra bus, each their own Everest. By the way, I watched some really good movies! Happy Yann :)",
             "es": "2 000 km en autobús, 39 horas. Algunos hacen ultra trail, yo hago ultra bus; cada quien tiene su propio Everest. ¡Por cierto, vi muy buenas películas! Happy Yann :)"
         },
@@ -86,7 +86,7 @@
             -38.52793085041916
         ],
         "description": {
-            "fr": "5 min après être arrivé à l'hostel, c'est un accueil chaleureux: direction la plage avec un petit groupe de 3 Joao, Alessandre (:brazil:) et Henri (:allemand:). Au programme: discussions, plouf dans l'eau et dégustation de coco et caïpirinha. Super ambiance, par la suite un petit festival, un match de foot et une petite location de kite à la journée !!",
+            "fr": "5 min après être arrivé à l'hostel, c'est un accueil chaleureux: direction la plage avec un petit groupe de 3 Joao, Alessandre (🇧🇷) et Henri (🇩🇪). Au programme: discussions, plouf dans l'eau et dégustation de coco et caïpirinha. Super ambiance, par la suite un petit festival, un match de foot et une petite location de kite à la journée !!",
             "en": "5 minutes after arriving at the hostel, a warm welcome: heading straight to the beach with a small group of 3—João, Alessandre (🇧🇷), and Henri (🇩🇪). On the agenda: chatting, a dip in the water, and enjoying fresh coconut and caipirinha. Great vibes! Afterwards, a little festival, a soccer match, and a quick day rental of some kite gear!!",
             "es": "5 minutos después de llegar al hostel, una cálida bienvenida: directo a la playa con un pequeño grupo de 3: João, Alessandre (🇧🇷) y Henri (🇩🇪). En el programa: charlas, chapuzón en el agua y degustación de coco y caipiriña. ¡Muy buen ambiente! Después, un pequeño festival, un partido de fútbol y un alquiler de kite por el día!!"
         },
@@ -105,7 +105,7 @@
             -38.728338
         ],
         "description": {
-            "fr": "Passage express pour une journée à l'indiana hostel: le vent est plus léger que sur le reste de la côte mais une vrai goût de reviens-y 👀",
+            "fr": "Passage express pour une journée à l'Indiana hostel: le vent est plus léger que sur le reste de la côte mais un vrai goût de reviens-y 👀",
             "en": "Quick one-day stop at Indiana Hostel: the wind is lighter than along the rest of the coast, definitely leaves you wanting more 👀",
             "es": "Paso exprés de un día por el Indiana Hostel: el viento es más suave que en el resto de la costa, pero definitivamente te deja con ganas de volver 👀"
         },
@@ -125,7 +125,7 @@
         ],
         "image": "assets/images/brazil/jericoacoara.jpeg",
         "description": {
-            "fr": "2 semaines de volontariat au Treehouse Kitecamp Jericoacoara. Au programme une ascencion sociale puis une démission après quelques désaccord avec les conditions du volontariat 👀",
+            "fr": "2 semaines de volontariat au Treehouse Kitecamp Jericoacoara. Au programme une ascension sociale puis une démission après quelques désaccords avec les conditions du volontariat 👀",
             "en": "2 weeks of volunteering at Treehouse Kitecamp Jericoacoara. On the agenda: climbing the social ladder, followed by resigning after a few disagreements over the volunteering conditions 👀",
             "es": "2 semanas de voluntariado en el Treehouse Kitecamp Jericoacoara. En el programa: un ascenso social y luego una renuncia tras algunos desacuerdos con las condiciones del voluntariado 👀"
         },
@@ -151,7 +151,7 @@
         ],
         "image": "assets/images/brazil/guriu.jpeg",
         "description": {
-            "fr": "Après la démission du volontariat à Jerico place aux vacances à Guriu !! Petite coloc (chambre) à 3 avec Lyron, Brice puis Alex en face du spot. Armé de ma 8m2, c'est parti pour s'entraîner tous les jours pendant une semaine 🌀💪",
+            "fr": "Après la démission du volontariat à Jerico place aux vacances à Guriú !! Petite coloc (chambre) à 3 avec Lyron, Brice puis Alex en face du spot. Armé de ma 8m2, c'est parti pour s'entraîner tous les jours pendant une semaine 🌀💪",
             "en": "After quitting the volunteer work in Jeri, it's time for vacation in Guriú!! A small shared room for 3 with Lyron, Brice, then Alex right across from the spot. Armed with my 8m², it's time to train every day during one week 🌀💪",
             "es": "¡Después de renunciar al voluntariado en Jeri, llegan las vacaciones en Guriú! Una pequeña habitación compartida para 3 con Lyron, Brice y luego Alex justo enfrente del spot. Armado con mi 8m², ¡a entrenar todos los días durante una semana! 🌀💪"
         },
@@ -170,7 +170,7 @@
         ],
         "image": "assets/images/brazil/prea.jpeg",
         "description": {
-            "fr": "Une semaine à Préa pour se prendre une tartine de vent",
+            "fr": "Une semaine à Preá pour se prendre une tartine de vent",
             "en": "A week in Preá to get slapped with a ton of wind",
             "es": "Una semana en Preá para comernos una buena ración de viento"
         },
