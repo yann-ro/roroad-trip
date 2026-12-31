@@ -46,6 +46,18 @@
     text-overflow: ellipsis;
 }
 
+.trip-player .trip-speed {
+    justify-content: center;
+    width: 44px;
+    border-radius: 12px;
+    font-family: 'Permanent Marker', cursive;
+    font-size: 15px;
+}
+
+.trip-player .trip-speed.is-fast {
+    color: #c25700;
+}
+
 .trip-player input {
     width: 160px;
     accent-color: #ff9800;
