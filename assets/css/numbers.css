@@ -1,0 +1,121 @@
+@import url('tracks.css');
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+
+.tiles {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 14px;
+}
+
+.tile {
+    background: white;
+    border-radius: 8px;
+    padding: 16px 12px;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+.tile b {
+    font-size: 28px;
+    line-height: 1.2;
+    color: #2d3436;
+}
+
+.tile span {
+    color: #555;
+    font-size: 14px;
+}
+
+.tile small {
+    margin-top: 4px;
+    color: #777;
+    font-size: 12px;
+}
+
+#earth {
+    text-align: center;
+    font-size: 18px;
+    margin: 24px 0 0;
+}
+
+#numbers h2 {
+    margin: 44px 0 14px;
+}
+
+.bar-row {
+    display: grid;
+    grid-template-columns: 130px 1fr 86px;
+    align-items: center;
+    gap: 10px;
+    padding: 5px 0;
+    font-size: 14px;
+    color: #333;
+}
+
+.bar-row:hover {
+    background: rgba(0, 0, 0, 0.04);
+}
+
+.bar-label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.bar-label .material-icons {
+    font-size: 18px;
+    color: #555;
+}
+
+.bar {
+    display: block;
+    height: 14px;
+    min-width: 2px;
+    border-radius: 0 4px 4px 0;
+    background: #c2620a;
+}
+
+.bar-value {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+}
+
+.track-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(260px, 100%), 1fr));
+    gap: 14px;
+}
+
+.track-link {
+    background: white;
+    border-radius: 8px;
+    padding: 12px 14px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    color: #333 !important;
+    text-decoration: none !important;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease;
+}
+
+.track-link:hover,
+.track-link:focus-visible {
+    transform: translateY(-3px);
+}
+
+.track-link strong {
+    font-size: 15px;
+    line-height: 1.3;
+}
+
+.track-link > span {
+    font-size: 13px;
+    color: #666;
+}
+
+.track-link .track-profile {
+    margin-top: auto;
+    padding-top: 8px;
+}

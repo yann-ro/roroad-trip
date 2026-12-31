@@ -12,7 +12,7 @@ export const TRANSPORT_ICONS = {
 };
 
 // Translations for UI elements
-const UI_TRANSLATIONS = {
+export const UI_TRANSLATIONS = {
     fr: {
         totalDistance: "Distance Totale",
         moreDetails: "Plus de détails..",
