@@ -1,13 +1,18 @@
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+<html lang="fr" data-lang="fr">
 
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ page.title }}</title>
+    {% include head.html %}
     <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
 
     <style>
+        /* === Textes traduits : seule la langue choisie est visible === */
+        html[data-lang="fr"] :is(.lang-en, .lang-es),
+        html[data-lang="en"] :is(.lang-fr, .lang-es),
+        html[data-lang="es"] :is(.lang-fr, .lang-en) {
+            display: none !important;
+        }
+
         /* === Sélecteur de langue === */
         .lang-selector-container {
             position: fixed;
@@ -184,7 +189,8 @@
             border-radius: 50%;
         }
 
-        .profile-trigger:hover .profile-card {
+        .profile-trigger:hover .profile-card,
+        .profile-trigger:focus-within .profile-card {
             opacity: 1;
             visibility: visible;
             transform: translateX(-50%) translateY(0);
@@ -215,6 +221,28 @@
                 left: 10vw;
                 width: 15vw;
                 height: 15vw;
+            }
+        }
+
+        .post-content iframe {
+            max-width: 100%;
+        }
+
+        @media (max-width: 600px) {
+            .post {
+                width: 100%;
+                box-sizing: border-box;
+            }
+
+            .banner-title {
+                font-size: 1.8em;
+            }
+
+            /* Tableaux de photos (cocktails, jus) : deux par ligne */
+            .post-content table:has(img) td {
+                display: inline-block;
+                width: 49% !important;
+                box-sizing: border-box;
             }
         }
 
@@ -305,6 +333,7 @@
             }
         }
     </style>
+    <script src="{{ '/assets/js/subpage.js' | relative_url }}" defer></script>
 </head>
 
 <body>
@@ -317,7 +346,7 @@
 
     {% if page.banner %}
     <div class="page-banner" style="--offset: {{ page.banner_offset | default: '50%' }};">
-        <img src="{{ page.banner | relative_url }}">
+        <img src="{{ page.banner | relative_url }}" alt="">
         <div class="banner-overlay">
             <h1 class="banner-title">{{ page.title }}</h1>
         </div>
@@ -325,7 +354,7 @@
     {% endif %}
 
     <div class="back-link-sidebar">
-        <a href="javascript:history.back()" id="back-link-text">← Retour à la carte</a>
+        <a href="{{ '/' | relative_url }}" id="back-link">← Retour à la carte</a>
     </div>
 
     <article class="post" style="padding: 20px; max-width: 800px; margin: 0 auto;">
@@ -336,7 +365,7 @@
         {% endunless %}
 
         <div class="post-content">
-            {{ content }}
+            {{ content | replace: '<img ', '<img loading="lazy" ' }}
         </div>
     </article>
 
@@ -347,157 +376,12 @@
         </svg>
     </a>
 
-    <script>
-        // === Gestion de la langue ===
-        const BACK_LINK_TEXTS = {
-            fr: "← Retour à la carte",
-            en: "← Back to map",
-            es: "← Volver al mapa"
-        };
-
-        function setAppLanguage(lang) {
-            localStorage.setItem('user-lang', lang);
-
-            // Mise à jour de l'état visuel des boutons
-            document.querySelectorAll('.lang-btn').forEach(btn => {
-                btn.classList.toggle('active', btn.dataset.lang === lang);
-            });
-
-            // Mise à jour du lien de retour
-            const backLink = document.getElementById('back-link-text');
-            if (backLink) {
-                backLink.textContent = BACK_LINK_TEXTS[lang] || BACK_LINK_TEXTS.fr;
-            }
-
-            // Émission de l'événement global écouté par JourneyManager & POIManager
-            window.dispatchEvent(new CustomEvent('languageChanged', { detail: { lang } }));
-        }
-
-        document.addEventListener('DOMContentLoaded', () => {
-            const savedLang = localStorage.getItem('user-lang') || 'fr';
-            setAppLanguage(savedLang);
-
-            document.querySelectorAll('.lang-btn').forEach(btn => {
-                btn.addEventListener('click', () => {
-                    setAppLanguage(btn.dataset.lang);
-                });
-            });
-        });
-
-        // === Gestion du carrousel ===
-        function updateCarousel(container, newIndex) {
-            const slides = container.querySelectorAll('.carousel-slide img');
-            const dots = container.querySelectorAll('.dot');
-
-            if (newIndex >= slides.length) newIndex = 0;
-            if (newIndex < 0) newIndex = slides.length - 1;
-
-            container.dataset.currentIndex = newIndex;
-
-            slides.forEach((img, i) => img.classList.toggle('active', i === newIndex));
-            dots.forEach((dot, i) => dot.classList.toggle('active', i === newIndex));
-        }
-
-        function moveSlide(button, direction) {
-            const container = button.closest('.carousel-container');
-            const currentIndex = parseInt(container.dataset.currentIndex || 0);
-            updateCarousel(container, currentIndex + direction);
-        }
-
-        function jumpSlide(dot, index) {
-            const container = dot.closest('.carousel-container');
-            updateCarousel(container, index);
-        }
-    </script>
+    {% if page.track_id %}
+    <iframe id="sc-player" title="SoundCloud" style="position: fixed; left: 0%; bottom: 1.1rem; z-index: 999999; width: 25vw; height: 10vh;"
+        scrolling="no" frameborder="no" allow="autoplay"
+        src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%{{ page.track_id }}&color=%23dc860c&auto_play=true&visual=false">
+    </iframe>
+    {% endif %}
 </body>
-
-{% if page.track_id %}
-<iframe id="sc-player" style="position: fixed; left: 0%; bottom: 1.1rem; z-index: 999999; width: 25vw; height: 10vh;"
-    scrolling="no" frameborder="no" allow="autoplay"
-    src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%{{ page.track_id }}&color=%23dc860c&auto_play=true&visual=false">
-</iframe>
-{% endif %}
-
-<style>
-    .lang-en,
-    .lang-es {
-        display: none;
-    }
-
-    body[data-lang="en"] .lang-fr,
-    body[data-lang="en"] .lang-es {
-        display: none !important;
-    }
-
-    body[data-lang="en"] .lang-en {
-        display: block !important;
-    }
-
-    body[data-lang="es"] .lang-fr,
-    body[data-lang="es"] .lang-en {
-        display: none !important;
-    }
-
-    body[data-lang="es"] .lang-es {
-        display: block !important;
-    }
-
-    body[data-lang="fr"] .lang-en,
-    body[data-lang="fr"] .lang-es {
-        display: none !important;
-    }
-
-    body[data-lang="fr"] .lang-fr {
-        display: block !important;
-    }
-
-    /* Pour les éléments inline (ex: titres) */
-    span.lang-en,
-    span.lang-es {
-        display: none;
-    }
-
-    body[data-lang="en"] span.lang-fr,
-    body[data-lang="en"] span.lang-es {
-        display: none !important;
-    }
-
-    body[data-lang="en"] span.lang-en {
-        display: inline !important;
-    }
-
-    body[data-lang="es"] span.lang-fr,
-    body[data-lang="es"] span.lang-en {
-        display: none !important;
-    }
-
-    body[data-lang="es"] span.lang-es {
-        display: inline !important;
-    }
-
-    body[data-lang="fr"] span.lang-en,
-    body[data-lang="fr"] span.lang-es {
-        display: none !important;
-    }
-
-    body[data-lang="fr"] span.lang-fr {
-        display: inline !important;
-    }
-</style>
-
-<script>
-    function applyLanguage(lang) {
-        document.body.setAttribute('data-lang', lang);
-    }
-
-    window.addEventListener('languageChanged', (e) => {
-        applyLanguage(e.detail?.lang || 'fr');
-    });
-
-    document.addEventListener('DOMContentLoaded', () => {
-        const savedLang = localStorage.getItem('user-lang') || 'fr';
-        applyLanguage(savedLang);
-    });
-</script>
 
 </html>

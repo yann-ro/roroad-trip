@@ -1,0 +1,17 @@
+{%- assign plain_title = page.title | replace: ', <br>', '<br>' | replace: '<br>', ' – ' | strip_html | normalize_whitespace -%}
+{%- if page.layout == 'home' -%}{%- assign plain_title = site.title -%}{%- endif -%}
+{%- assign share_image = page.banner | default: site.share_image -%}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ plain_title }}{% unless page.layout == 'home' %} | {{ site.title }}{% endunless %}</title>
+<meta name="description" content="{{ page.description | default: site.description | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="icon" type="image/png" href="{{ '/favicon.png' | relative_url }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{{ plain_title | escape }}">
+<meta property="og:description" content="{{ page.description | default: site.description | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ share_image | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+<script src="{{ '/assets/js/lang.js' | relative_url }}"></script>

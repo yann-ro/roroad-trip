@@ -1,13 +1,23 @@
-title: Yann Ro
-description: A simple landing page
+title: Roroad Trip
+description: "Carnet de route de Yann en Amérique latine : la carte du voyage, les photos, les treks et les sessions de kite."
+share_image: assets/images/brazil/treehouse-house.jpeg
 theme: minima
 markdown: kramdown
 
 baseurl: "/roroad-trip"
-url: "http://localhost:4000"
+url: "https://yann-ro.github.io"
 
 include:
   - assets/gpx
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - Makefile
+  - README.md
+  - helper
+  - script
+  - vendor
 
 profiles:
   yann: '<span class="profile-trigger">Yann<span class="profile-card"><img src="/roroad-trip/assets/images/mexico/people/yann.png" class="profile-pic"><span class="flag-overlay">🇲🇫</span></span></span>'

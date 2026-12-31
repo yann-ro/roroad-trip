@@ -1,5 +1,13 @@
-up:
+.PHONY: up tracks check compress
+
+up: tracks
 	bundle exec jekyll serve --baseurl /roroad-trip
+
+tracks:
+	bundle exec ruby script/build_tracks.rb
+
+check:
+	bundle exec ruby script/check.rb
 
 compress:
 	$(if $(FILE),,$(error Please specify a file: make compress FILE=path/to/video.mov))

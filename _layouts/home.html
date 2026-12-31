@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr" data-lang="fr">
+
+<head>
+    {% include head.html %}
+
+    <!-- Import packages CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime&family=Permanent+Marker&display=swap">
+
+    <!-- Import local CSS -->
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/poi.css' | relative_url }}">
+
+    <!-- Import packages JS -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet.geodesic@2.7.2"></script>
+
+    <!-- Import local JS -->
+    <script type="module" src="{{ '/assets/js/main.js' | relative_url }}"></script>
+</head>
+
+<body>
+{{ content }}
+</body>
+
+</html>

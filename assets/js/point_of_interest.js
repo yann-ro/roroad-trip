@@ -1,23 +1,17 @@
+import { loadJsonFiles } from './data.js';
 import { generatePolaroidHTML } from './journey.js';
 
-function getLangText(field, lang = 'fr') {
-    if (!field) return '';
-    if (typeof field === 'string') return field;
-    if (typeof field === 'object') {
-        return field[lang] || field['fr'] || Object.values(field)[0] || '';
-    }
-    return '';
-}
+const getLangText = window.SiteLang.text;
 
 export class POIManager {
     constructor(map) {
         this.map = map;
         this.poisData = [];
-        this.currentLang = localStorage.getItem('user-lang') || 'fr';
+        this.currentLang = SiteLang.get();
         this.layer = L.layerGroup().addTo(this.map);
 
         window.addEventListener('languageChanged', (e) => {
-            this.setLanguage(e.detail?.lang || localStorage.getItem('user-lang') || 'fr');
+            this.setLanguage(e.detail.lang);
         });
     }
 
@@ -27,18 +21,8 @@ export class POIManager {
     }
 
     async load(urls) {
-        try {
-            const urlList = Array.isArray(urls) ? urls : [urls];
-
-            const responses = await Promise.all(urlList.map(url => fetch(url)));
-            const dataArrays = await Promise.all(responses.map(res => res.json()));
-
-            this.poisData = dataArrays.flat();
-
-            this.render();
-        } catch (error) {
-            console.error("Erreur chargement POI:", error);
-        }
+        this.poisData = await loadJsonFiles(urls);
+        this.render();
     }
 
     render() {

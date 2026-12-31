@@ -82,40 +82,35 @@ myKite.load(
 );
 
 
-document.addEventListener('DOMContentLoaded', () => {
-    const langBtn = document.getElementById('lang-btn');
-    const langDropdown = document.getElementById('lang-dropdown');
-    const currentFlag = document.getElementById('current-flag');
+// === Menu de langue ===
+const langBtn = document.getElementById('lang-btn');
+const langDropdown = document.getElementById('lang-dropdown');
+const currentFlag = document.getElementById('current-flag');
 
-    const flags = { fr: '🇫🇷', en: '🇬🇧', es: '🇪🇸' };
+const flags = { fr: '🇫🇷', en: '🇬🇧', es: '🇪🇸' };
 
-    // Toggle menu
-    langBtn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        langDropdown.classList.toggle('show');
-    });
+function toggleLangMenu(open) {
+    langDropdown.classList.toggle('show', open);
+    langBtn.setAttribute('aria-expanded', open);
+}
 
-    document.addEventListener('click', () => {
-        langDropdown.classList.remove('show');
-    });
+function showCurrentFlag() {
+    currentFlag.textContent = flags[SiteLang.get()];
+}
 
-    // Sélection de langue
-    langDropdown.querySelectorAll('li').forEach(item => {
-        item.addEventListener('click', () => {
-            const selectedLang = item.getAttribute('data-lang');
+showCurrentFlag();
+window.addEventListener('languageChanged', showCurrentFlag);
 
-            // 1. Mettre à jour le drapeau
-            currentFlag.textContent = flags[selectedLang];
+langBtn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    toggleLangMenu(!langDropdown.classList.contains('show'));
+});
 
-            // 2. Sauvegarder dans le localStorage
-            localStorage.setItem('user-lang', selectedLang);
+document.addEventListener('click', () => toggleLangMenu(false));
+document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') toggleLangMenu(false);
+});
 
-            // 3. ÉMETTRE L'ÉVÉNEMENT POUR AVERTIR LE JOURNEY MANAGER
-            window.dispatchEvent(new CustomEvent('languageChanged', {
-                detail: { lang: selectedLang }
-            }));
-
-            langDropdown.classList.remove('show');
-        });
-    });
+langDropdown.querySelectorAll('button').forEach(item => {
+    item.addEventListener('click', () => SiteLang.set(item.dataset.lang));
 });

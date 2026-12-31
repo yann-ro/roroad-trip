@@ -1,10 +1,8 @@
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: site.lang | default: 'fr' }}">
+<html lang="fr" data-lang="fr">
 
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <h1 class="title">{{ page.title }}</h1>
+    {% include head.html %}
     <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
 
     <style>
@@ -57,9 +55,9 @@
         }
 
         .backpack-wrapper {
-            --bag-size: 40vh;
-            --item-size: 10vh;
-            --radius: 40vh;
+            --bag-size: min(40vh, 40vw);
+            --item-size: min(10vh, 12vw);
+            --radius: min(40vh, 41vw);
             position: relative;
             width: 100vw;
             height: 80vh;
@@ -100,8 +98,8 @@
         }
 
         .gear-node img {
-            width: 100px;
-            height: 100px;
+            width: min(100px, 13vw);
+            height: min(100px, 13vw);
             object-fit: contain;
         }
 
@@ -123,12 +121,12 @@
             box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
         }
 
-        .gear-node:hover {
+        .gear-node:is(:hover, :focus) {
             transform: rotate(calc(var(--angle) * 1deg)) translate(var(--radius)) rotate(calc(var(--angle) * -1deg)) scale(1.5);
             z-index: 100;
         }
 
-        .gear-node:hover .info-card {
+        .gear-node:is(:hover, :focus) .info-card {
             opacity: 1;
             transform: translate(-50%, -50%) translateY(calc(var(--direction) * 125% * -1));
         }
@@ -166,6 +164,24 @@
             }
         }
 
+        @media (max-width: 600px) {
+            .title {
+                margin-top: 50px;
+                font-size: 7vw;
+                letter-spacing: 1vw;
+            }
+
+            .backpack-wrapper {
+                height: 110vw;
+                overflow-x: clip;
+            }
+
+            /* Fiche toujours centrée dans l'écran, même pour les objets sur les bords */
+            .info-card {
+                left: calc(50% - cos(var(--angle) * 1deg) * var(--radius) / 1.5);
+            }
+        }
+
         .bug-report-button {
             position: fixed;
             bottom: 20px;
@@ -200,6 +216,7 @@
             fill: #ea4335;
         }
     </style>
+    <script src="{{ '/assets/js/subpage.js' | relative_url }}" defer></script>
 </head>
 
 <body>
@@ -212,8 +229,10 @@
     </div>
 
     <div class="back-link-sidebar">
-        <a href="javascript:history.back()" id="back-link">← Retour à la carte</a>
+        <a href="{{ '/' | relative_url }}" id="back-link">← Retour à la carte</a>
     </div>
+
+    <h1 class="title">{{ page.title }}</h1>
 
     <div class="backpack-wrapper" style="--total: {{ page.items.size }};">
 
@@ -222,10 +241,10 @@
             <div class="css-line" style="--i: {{ forloop.index0 }};"></div>
             {% endfor %}
         </div>
-        <img src="/roroad-trip/assets/images/valise/sac-rando.png" class="central-bag">
+        <img src="/roroad-trip/assets/images/valise/sac-rando.png" class="central-bag" alt="">
 
         {% for item in page.items %}
-        <div class="gear-node" style="--i: {{ forloop.index0 }};">
+        <div class="gear-node" tabindex="0" style="--i: {{ forloop.index0 }};">
             <img src="{{ item.img }}" alt="{{ item.name.fr | default: item.name }}">
             <div class="info-card">
                 <strong class="item-name" data-fr="{{ item.name.fr | default: item.name | escape }}"
@@ -251,47 +270,6 @@
                 d="M480-80q-106 0-186-68.5T197-322l-77 77-57-56 87-87q-13-26-21.5-54.5T120-423h-80v-80h80q0-25 5-51.5t16-52.5l-95-94 57-57 101 101q41-55 101-89t128-40v-95h80v95q68 6 128 40t101 89l101-101 57 57-95 94q11 26 16 52.5t5 51.5h80v80h-80q0 28-8.5 56.5T836-332l87 87-57 56-77-77q-17 104-97 172.5T480-80Zm0-120q75 0 127.5-52.5T660-380v-100H300v100q0 75 52.5 127.5T480-200Zm-100-260h200v-120q0-42-29-71t-71-29q-42 0-71 29t-29 71v120Z" />
         </svg>
     </a>
-
-    <!-- Script de changement dynamique de langue -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const buttons = document.querySelectorAll('.lang-btn');
-            const backLink = document.getElementById('back-link');
-
-            const backTexts = {
-                fr: '← Retour à la carte',
-                en: '← Back to map',
-                es: '← Volver al mapa'
-            };
-
-            buttons.forEach(btn => {
-                btn.addEventListener('click', () => {
-                    const lang = btn.getAttribute('data-lang');
-
-                    // Active le bon bouton
-                    buttons.forEach(b => b.classList.remove('active'));
-                    btn.classList.add('active');
-
-                    // Met à jour le texte du bouton de retour
-                    if (backLink && backTexts[lang]) {
-                        backLink.textContent = backTexts[lang];
-                    }
-
-                    // Met à jour les noms des items
-                    document.querySelectorAll('.item-name').forEach(el => {
-                        const val = el.getAttribute(`data-${lang}`);
-                        if (val) el.textContent = val;
-                    });
-
-                    // Met à jour les descriptions des items
-                    document.querySelectorAll('.item-desc').forEach(el => {
-                        const val = el.getAttribute(`data-${lang}`);
-                        if (val) el.textContent = val;
-                    });
-                });
-            });
-        });
-    </script>
 </body>
 
 </html>

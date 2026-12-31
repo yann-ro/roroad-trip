@@ -11,10 +11,12 @@ export class BackgroundMap {
 
     initLayers() {
 
-        this.map.setView([18.121997, -41.225524], 3);
+        // Sur un petit écran on dézoome d'un cran pour voir tout le trajet
+        const isSmallScreen = window.innerWidth < 600;
+        this.map.setView(isSmallScreen ? [5, -65] : [18.121997, -41.225524], isSmallScreen ? 2 : 3);
 
         L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', {
-            attribution: '',
+            attribution: 'Tiles &copy; Esri',
         }).addTo(this.map);
 
         L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}', {

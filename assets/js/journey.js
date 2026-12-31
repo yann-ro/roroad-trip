@@ -1,3 +1,4 @@
+import { loadJsonFiles } from './data.js';
 const TRANSPORT_ICONS = {
     walk: "directions_walk",
     bus: "directions_bus",
@@ -59,20 +60,13 @@ const UI_TRANSLATIONS = {
     }
 };
 
-function getLangText(field, lang = 'fr') {
-    if (!field) return '';
-    if (typeof field === 'string') return field;
-    if (typeof field === 'object') {
-        return field[lang] || field['fr'] || Object.values(field)[0] || '';
-    }
-    return '';
-}
+const getLangText = window.SiteLang.text;
 
 export class JourneyManager {
     constructor(map) {
         this.map = map;
         this.journeyData = [];
-        this.currentLang = localStorage.getItem('user-lang') || 'fr';
+        this.currentLang = SiteLang.get();
 
         this.layers = {
             paths: L.layerGroup().addTo(this.map),
@@ -85,6 +79,8 @@ export class JourneyManager {
 
         this.statsControl.onAdd = () => {
             const div = L.DomUtil.create('div', 'journey-stats-card');
+            // Sur mobile la carte est repliée : un tap affiche le détail
+            div.addEventListener('click', () => div.classList.toggle('is-open'));
             L.DomEvent.disableClickPropagation(div);
             L.DomEvent.disableScrollPropagation(div);
             return div;
@@ -94,7 +90,7 @@ export class JourneyManager {
 
         // Listen for language change events dispatched by the language selector
         window.addEventListener('languageChanged', (e) => {
-            this.setLanguage(e.detail?.lang || localStorage.getItem('user-lang') || 'fr');
+            this.setLanguage(e.detail.lang);
         });
     }
 
@@ -104,18 +100,8 @@ export class JourneyManager {
     }
 
     async load(urls) {
-        try {
-            const urlList = Array.isArray(urls) ? urls : [urls];
-
-            const responses = await Promise.all(urlList.map(url => fetch(url)));
-            const dataArrays = await Promise.all(responses.map(res => res.json()));
-
-            this.journeyData = dataArrays.flat();
-
-            this.render();
-        } catch (error) {
-            console.error("Error loading the journey data:", error);
-        }
+        this.journeyData = await loadJsonFiles(urls);
+        this.render();
     }
 
     render() {
@@ -364,14 +350,14 @@ export class JourneyManager {
             <div class="stats-row">
                 <span class="material-icons stats-icon">${iconName}</span>
                 <span class="stats-mode">${translatedMode}</span>
-                <span class="stats-dist">${dist.toLocaleString()} km</span>
+                <span class="stats-dist">${dist.toLocaleString(this.currentLang)} km</span>
             </div>
         `;
         }
 
         statsContainer.innerHTML = `
         <div class="stats-title">${langUI.totalDistance}</div>
-        <div class="stats-total">${totalDistance.toLocaleString()} km</div>
+        <div class="stats-total">${totalDistance.toLocaleString(this.currentLang)} km</div>
         <div class="stats-list">
             ${rowsHTML}
         </div>
@@ -380,10 +366,18 @@ export class JourneyManager {
     }
 }
 
+// Le titre peut contenir une icône en HTML : on n'en garde que le texte
+function toAltText(title) {
+    const template = document.createElement('template');
+    template.innerHTML = title;
+    template.content.querySelectorAll('.material-icons').forEach(icon => icon.remove());
+    return template.content.textContent.trim().replace(/"/g, '&quot;');
+}
+
 export function generatePolaroidHTML(image, title, description, badge = '', linkPath = '', lang = 'fr') {
     const imageBlock = image ? `
         <div class="polaroid-image-wrapper">
-            <img src="${image}" alt="${title}">
+            <img src="${image}" alt="${toAltText(title)}">
         </div>
     ` : '';
 

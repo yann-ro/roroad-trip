@@ -69,11 +69,12 @@ body {
     font-size: 5vw;
     margin: 0;
     letter-spacing: 2.2vw;
+    --outline: min(5px, 0.4vw);
     text-shadow:
-        -5px -5px 0 #fff,
-        5px -5px 0 #fff,
-        -5px 5px 0 #fff,
-        5px 5px 0 #fff;
+        calc(-1 * var(--outline)) calc(-1 * var(--outline)) 0 #fff,
+        var(--outline) calc(-1 * var(--outline)) 0 #fff,
+        calc(-1 * var(--outline)) var(--outline) 0 #fff,
+        var(--outline) var(--outline) 0 #fff;
 }
 
 .header-yann {
