@@ -1,0 +1,602 @@
+/* Page « Dans ma valise » */
+:root {
+    --marker: 'Permanent Marker', cursive;
+    --typewriter: 'Courier Prime', monospace;
+}
+
+body {
+    --bg: #f2a541;
+    --glow: #ffd27d;
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    color: #222;
+    font-family: system-ui, sans-serif;
+    background-color: var(--bg);
+    background-image: radial-gradient(rgba(255, 255, 255, 0.35) 1.5px, transparent 1.5px);
+    background-size: 26px 26px;
+    transition: background-color 0.6s ease;
+}
+
+/* Chaque catégorie a sa couleur */
+body[data-cat="tech"] { --bg: #62c0e3; --glow: #b5e6f7; }
+body[data-cat="fringues"] { --bg: #ef8468; --glow: #ffc3ae; }
+body[data-cat="pleinair"] { --bg: #8dbd5b; --glow: #cfe8a8; }
+body[data-cat="bazar"] { --bg: #b79be0; --glow: #e0d0f7; }
+
+html[data-lang="fr"] :is(.lang-en, .lang-es),
+html[data-lang="en"] :is(.lang-fr, .lang-es),
+html[data-lang="es"] :is(.lang-fr, .lang-en) {
+    display: none;
+}
+
+button {
+    font: inherit;
+    color: inherit;
+}
+
+:focus-visible {
+    outline: 3px solid #222;
+    outline-offset: 3px;
+    border-radius: 8px;
+}
+
+/* === Haut de page === */
+.bag-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 16px 0;
+}
+
+.bag-nav a,
+.bag-langs {
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.bag-nav a {
+    padding: 9px 15px;
+    color: #333;
+    font-size: 14px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.bag-langs {
+    display: flex;
+    padding: 3px;
+}
+
+.lang-btn {
+    border: 0;
+    border-radius: 16px;
+    padding: 6px 12px;
+    background: none;
+    color: #555;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.lang-btn.active {
+    background: #2d3436;
+    color: white;
+}
+
+.bag-header {
+    text-align: center;
+    padding: 0 12px;
+}
+
+.bag-title {
+    display: inline-block;
+    margin: 0 0 10px;
+    font: 400 clamp(34px, 5.2vw, 72px) / 1.15 var(--marker);
+    letter-spacing: 0.06em;
+    transform: rotate(-2deg);
+    /* Contour blanc façon autocollant, comme le titre de la carte */
+    --outline: 5px;
+    text-shadow:
+        calc(var(--outline) * 1.00) calc(var(--outline) * 0.00) 0 white,
+        calc(var(--outline) * 0.92) calc(var(--outline) * 0.38) 0 white,
+        calc(var(--outline) * 0.71) calc(var(--outline) * 0.71) 0 white,
+        calc(var(--outline) * 0.38) calc(var(--outline) * 0.92) 0 white,
+        calc(var(--outline) * 0.00) calc(var(--outline) * 1.00) 0 white,
+        calc(var(--outline) * -0.38) calc(var(--outline) * 0.92) 0 white,
+        calc(var(--outline) * -0.71) calc(var(--outline) * 0.71) 0 white,
+        calc(var(--outline) * -0.92) calc(var(--outline) * 0.38) 0 white,
+        calc(var(--outline) * -1.00) calc(var(--outline) * 0.00) 0 white,
+        calc(var(--outline) * -0.92) calc(var(--outline) * -0.38) 0 white,
+        calc(var(--outline) * -0.71) calc(var(--outline) * -0.71) 0 white,
+        calc(var(--outline) * -0.38) calc(var(--outline) * -0.92) 0 white,
+        calc(var(--outline) * -0.00) calc(var(--outline) * -1.00) 0 white,
+        calc(var(--outline) * 0.38) calc(var(--outline) * -0.92) 0 white,
+        calc(var(--outline) * 0.71) calc(var(--outline) * -0.71) 0 white,
+        calc(var(--outline) * 0.92) calc(var(--outline) * -0.38) 0 white;
+    filter: drop-shadow(0 4px 5px rgba(0, 0, 0, 0.22));
+}
+
+.bag-filters {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+.bag-filters button {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border: 0;
+    border-radius: 20px;
+    padding: 4px 14px 4px 8px;
+    background: rgba(255, 255, 255, 0.75);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.bag-filters button:hover {
+    transform: translateY(-2px);
+    background: white;
+}
+
+.bag-filters button[aria-pressed="true"] {
+    background: #222;
+    color: white;
+}
+
+.bag-filters img,
+.tag-meta img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.bag-filters small {
+    opacity: 0.65;
+}
+
+/* === Le sac et ses objets === */
+.bag-stage {
+    flex: 1;
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    grid-auto-rows: minmax(128px, 1fr);
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 10px 20px 24px;
+    box-sizing: border-box;
+}
+
+.bag-center,
+.gear {
+    position: relative;
+    border: 0;
+    padding: 0;
+    background: none;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.bag-center {
+    grid-area: 2 / 3 / span 2 / span 3;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 0;
+}
+
+/* Soleil derrière le sac */
+.bag-center::before {
+    content: '';
+    position: absolute;
+    inset: 50% auto auto 50%;
+    height: min(112%, 38vw);
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: var(--glow);
+    transform: translate(-50%, -50%);
+    transition: background-color 0.6s ease;
+}
+
+.bag-center img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    filter: drop-shadow(0 12px 14px rgba(0, 0, 0, 0.3));
+    transition: scale 0.3s ease;
+}
+
+.bag-center:hover img {
+    scale: 1.04;
+}
+
+.bag-center.is-shaking img {
+    animation: bag-shake 0.6s ease;
+}
+
+.bag-hint {
+    position: absolute;
+    bottom: 0;
+    padding: 5px 14px;
+    background: #ffe9a8;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    font: 16px var(--marker);
+    transform: rotate(-3deg);
+}
+
+.gear {
+    --tilt: 5deg;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    translate: var(--drag-x, 0) var(--drag-y, 0);
+    transition: translate 0.7s cubic-bezier(0.3, 1.35, 0.5, 1), scale 0.5s ease, opacity 0.3s ease, filter 0.3s ease;
+    transition-delay: calc(var(--i) * 25ms);
+    touch-action: manipulation;
+}
+
+/* Un peu de désordre : inclinaisons et décalages */
+.gear:nth-child(4n) { top: 12px; left: -8px; }
+.gear:nth-child(4n + 1) { top: -10px; left: 10px; }
+.gear:nth-child(7n + 3) { top: 14px; left: 14px; }
+.gear:nth-child(even) { --tilt: -6deg; }
+.gear:nth-child(3n) { --tilt: 9deg; }
+.gear:nth-child(5n) { --tilt: -11deg; }
+
+.gear img {
+    width: min(132px, 88%);
+    height: min(118px, 12.5vh);
+    object-fit: contain;
+    rotate: var(--tilt);
+    filter: drop-shadow(0 5px 5px rgba(0, 0, 0, 0.25));
+    animation: gear-float 5s ease-in-out infinite alternate;
+    animation-delay: calc(var(--i) * -0.7s);
+    transition: rotate 0.25s ease, scale 0.25s ease;
+}
+
+.gear-name {
+    margin-top: 2px;
+    padding: 1px 9px;
+    background: white;
+    font: 14px var(--marker);
+    opacity: 0;
+    transform: translateY(-6px) rotate(-2deg);
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.gear:is(:hover, :focus-visible) {
+    z-index: 6;
+}
+
+.gear:is(:hover, :focus-visible) img {
+    rotate: 0deg;
+    scale: 1.2;
+}
+
+.gear:is(:hover, :focus-visible) .gear-name {
+    opacity: 1;
+    transform: translateY(6px) rotate(-2deg);
+}
+
+.gear.is-off {
+    opacity: 0.22;
+    filter: grayscale(1);
+    scale: 0.75;
+    transition-delay: 0s;
+}
+
+.gear.is-dragged {
+    cursor: grabbing;
+    transition: none;
+}
+
+.is-packed .gear {
+    translate: var(--to-bag-x) var(--to-bag-y);
+    scale: 0.1;
+    opacity: 0;
+    pointer-events: none;
+    transition-timing-function: ease-in;
+}
+
+.is-instant .gear {
+    transition: none;
+}
+
+/* === Fiche façon étiquette de bagage === */
+.tag {
+    width: min(760px, 100vw - 32px);
+    max-height: calc(100dvh - 32px);
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #222;
+    overflow: visible;
+}
+
+.tag::backdrop {
+    background: rgba(20, 20, 20, 0.55);
+    backdrop-filter: blur(6px);
+}
+
+.tag[open] {
+    animation: tag-in 0.45s cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+
+.tag-card {
+    position: relative;
+    display: grid;
+    grid-template-columns: 42% 1fr;
+    max-height: inherit;
+    box-sizing: border-box;
+    background: #fffaf0;
+    border-radius: 22px;
+    overflow: hidden auto;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    transform: rotate(-1deg);
+}
+
+.tag-photo {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 320px;
+    padding: 24px;
+    box-sizing: border-box;
+    background: #f2a541 radial-gradient(rgba(255, 255, 255, 0.4) 1.5px, transparent 1.5px) 0 0 / 22px 22px;
+}
+
+.tag[data-cat="tech"] .tag-photo { background-color: #62c0e3; }
+.tag[data-cat="fringues"] .tag-photo { background-color: #ef8468; }
+.tag[data-cat="pleinair"] .tag-photo { background-color: #8dbd5b; }
+.tag[data-cat="bazar"] .tag-photo { background-color: #b79be0; }
+
+/* Œillet de l'étiquette */
+.tag-photo::before {
+    content: '';
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    width: 18px;
+    height: 18px;
+    border: 6px solid #fffaf0;
+    border-radius: 50%;
+    background: #444;
+}
+
+.tag-photo img {
+    width: 100%;
+    height: 250px;
+    object-fit: contain;
+    filter: drop-shadow(0 8px 8px rgba(0, 0, 0, 0.3));
+    animation: tag-object 0.45s cubic-bezier(0.2, 1.5, 0.4, 1);
+}
+
+.tag-stamp {
+    position: absolute;
+    bottom: 34px;
+    padding: 4px 14px;
+    border: 4px solid #c62828;
+    border-radius: 8px;
+    background: rgba(255, 250, 240, 0.88);
+    color: #c62828;
+    font: 700 24px var(--typewriter);
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transform: rotate(-12deg);
+}
+
+.tag-stamp[hidden] {
+    display: none;
+}
+
+.tag-text {
+    display: flex;
+    flex-direction: column;
+    padding: 30px 30px 24px;
+}
+
+.tag-meta,
+.tag-meta span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.tag-meta {
+    justify-content: space-between;
+    margin: 0;
+    padding: 0 40px 10px 0;
+    border-bottom: 2px dashed #d8cdb8;
+    font-size: 14px;
+    color: #665d4e;
+}
+
+.tag h2 {
+    margin: 18px 0 8px;
+    font: 400 32px/1.15 var(--marker);
+}
+
+#tag-desc {
+    margin: 0 0 20px;
+    font: 17px/1.5 var(--typewriter);
+}
+
+.tag-nav {
+    display: flex;
+    gap: 10px;
+    margin-top: auto;
+}
+
+.tag-nav button,
+.tag-close {
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 50%;
+    background: #222;
+    color: white;
+    font-size: 19px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.tag-nav button:hover,
+.tag-close:hover {
+    transform: scale(1.1);
+}
+
+.tag-close {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    z-index: 1;
+    width: 38px;
+    height: 38px;
+    font-size: 15px;
+}
+
+@keyframes gear-float {
+    from { translate: 0 -4px; }
+    to { translate: 0 5px; }
+}
+
+@keyframes bag-shake {
+    20% { transform: rotate(-4deg) scale(1.05); }
+    45% { transform: rotate(4deg) scale(0.97); }
+    70% { transform: rotate(-2deg); }
+}
+
+@keyframes tag-in {
+    from { opacity: 0; transform: translateY(60px) rotate(6deg) scale(0.9); }
+}
+
+@keyframes tag-object {
+    from { transform: scale(0.6) rotate(-14deg); }
+}
+
+/* Pas de survol au doigt : les noms restent affichés */
+@media (max-width: 800px), (hover: none) {
+    .gear .gear-name,
+    .gear:is(:hover, :focus-visible) .gear-name {
+        opacity: 1;
+        transform: rotate(-2deg);
+        margin-top: 6px;
+        font-size: 12px;
+    }
+
+    .gear:is(:hover, :focus-visible) img {
+        scale: 1.05;
+    }
+}
+
+@media (max-width: 800px) {
+    .gear:nth-child(n) {
+        top: 0;
+        left: 0;
+    }
+
+    .bag-center::before {
+        height: 112%;
+    }
+
+    .bag-stage {
+        grid-template-columns: repeat(3, 1fr);
+        grid-auto-rows: 142px;
+        padding: 10px 10px 30px;
+    }
+
+    .bag-center {
+        grid-area: 1 / 1 / span 2 / span 3;
+        margin: 14px 0 22px;
+    }
+
+    .gear img {
+        height: 88px;
+    }
+
+    .bag-title {
+        margin-top: 16px;
+        --outline: 3.5px;
+    }
+
+    .bag-filters {
+        gap: 6px;
+    }
+
+    .bag-filters button {
+        padding: 3px 10px 3px 6px;
+        font-size: 13px;
+    }
+
+    .tag-card {
+        grid-template-columns: 1fr;
+    }
+
+    .tag-photo {
+        min-height: 0;
+        padding: 20px;
+    }
+
+    .tag-photo img {
+        height: min(210px, 28vh);
+    }
+
+    .tag-text {
+        padding: 20px 20px 18px;
+    }
+
+    .tag-meta {
+        padding-right: 0;
+    }
+
+    .tag h2 {
+        font-size: 26px;
+        margin-top: 14px;
+    }
+
+    #tag-desc {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .lang-btn {
+        padding: 6px 7px;
+        font-size: 12px;
+    }
+
+    .bag-nav {
+        padding: 10px 10px 0;
+    }
+
+    .bag-nav a {
+        padding: 8px 11px;
+        font-size: 13px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}

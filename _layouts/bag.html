@@ -3,273 +3,64 @@
 
 <head>
     {% include head.html %}
-    <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}">
-
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Permanent+Marker&display=swap');
-
-        /* Sélecteur de langue interactif */
-        .lang-switch {
-            position: fixed;
-            top: 20px;
-            right: 20px;
-            z-index: 10000;
-            display: flex;
-            gap: 6px;
-            background: rgba(255, 255, 255, 0.9);
-            padding: 5px 10px;
-            border-radius: 20px;
-            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
-            backdrop-filter: blur(5px);
-        }
-
-        .lang-btn {
-            border: none;
-            background: transparent;
-            color: #666;
-            font-weight: bold;
-            font-size: 13px;
-            padding: 4px 10px;
-            border-radius: 12px;
-            cursor: pointer;
-            transition: all 0.2s ease;
-        }
-
-        .lang-btn.active,
-        .lang-btn:hover {
-            color: #fff;
-            background: #333;
-        }
-
-        .title {
-            text-align: center;
-            font-family: 'Permanent Marker', system-ui;
-            font-size: 5vw;
-            margin: 0;
-            letter-spacing: 2.2vw;
-            text-shadow:
-                -3px -3px 0 #fff,
-                3px -3px 0 #fff,
-                -3px 3px 0 #fff,
-                3px 3px 0 #fff;
-        }
-
-        .backpack-wrapper {
-            --bag-size: min(40vh, 40vw);
-            --item-size: min(10vh, 12vw);
-            --radius: min(40vh, 41vw);
-            position: relative;
-            width: 100vw;
-            height: 80vh;
-            background: #fdfdfd;
-            display: flex;
-            text-align: center;
-            align-items: center;
-            justify-content: center;
-            margin: 40px 0;
-            overflow: visible;
-        }
-
-        .central-bag {
-            width: var(--bag-size);
-            z-index: 5;
-            filter: drop-shadow(0 15px 30px rgba(0, 0, 0, 0.15));
-            align-items: center;
-        }
-
-        .gear-node {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            width: var(--item-size);
-            height: var(--item-size);
-
-            display: flex;
-            align-items: center;
-            justify-content: center;
-
-            margin-top: calc(var(--item-size) / -2);
-            margin-left: calc(var(--item-size) / -2);
-            --angle: calc((var(--i) * (360 / var(--total))) - 90);
-            transform: rotate(calc(var(--angle) * 1deg)) translate(var(--radius)) rotate(calc(var(--angle) * -1deg));
-
-            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
-            --direction: sin(calc(var(--angle) * 1deg));
-        }
-
-        .gear-node img {
-            width: min(100px, 13vw);
-            height: min(100px, 13vw);
-            object-fit: contain;
-        }
-
-        .info-card {
-            position: absolute;
-            bottom: auto;
-            top: 125%;
-            transform: translate(-50%, -50%) translateY(calc(var(--direction) * var(--distance) * -1));
-            width: 200px;
-            background: #333;
-            color: #fff;
-            padding: 12px;
-            border-radius: 8px;
-            font-size: 13px;
-            opacity: 0;
-            pointer-events: none;
-            transition: all 0.3s;
-            text-align: center;
-            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
-        }
-
-        .gear-node:is(:hover, :focus) {
-            transform: rotate(calc(var(--angle) * 1deg)) translate(var(--radius)) rotate(calc(var(--angle) * -1deg)) scale(1.5);
-            z-index: 100;
-        }
-
-        .gear-node:is(:hover, :focus) .info-card {
-            opacity: 1;
-            transform: translate(-50%, -50%) translateY(calc(var(--direction) * 125% * -1));
-        }
-
-        .backpack-wrapper:hover .gear-lines line {
-            stroke: #ccc;
-        }
-
-        .back-link-sidebar {
-            position: static;
-            transform: none;
-            margin-top: 20px;
-            display: block;
-            left: 20px;
-            top: 50%;
-            z-index: 1000;
-        }
-
-        .back-link-sidebar a {
-            text-decoration: none;
-            background-color: #f4f4f4;
-            padding: 10px 15px;
-            border-radius: 20px;
-            border: 1px solid #ccc;
-            color: #333;
-            font-size: 14px;
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-        }
-
-        @media (min-aspect-ratio: 1) {
-            .back-link-sidebar {
-                position: fixed;
-                transform: translateY(-50%);
-                margin-top: 0;
-            }
-        }
-
-        @media (max-width: 600px) {
-            .title {
-                margin-top: 50px;
-                font-size: 7vw;
-                letter-spacing: 1vw;
-            }
-
-            .backpack-wrapper {
-                height: 110vw;
-                overflow-x: clip;
-            }
-
-            /* Fiche toujours centrée dans l'écran, même pour les objets sur les bords */
-            .info-card {
-                left: calc(50% - cos(var(--angle) * 1deg) * var(--radius) / 1.5);
-            }
-        }
-
-        .bug-report-button {
-            position: fixed;
-            bottom: 20px;
-            right: 20px;
-            background-color: #ea4335;
-            border: 1px solid #dadce0;
-            padding: 8px 16px 8px 12px;
-            border-radius: 24px;
-            text-decoration: none;
-            display: none;
-            align-items: center;
-            gap: 8px;
-            font-family: 'Google Sans', Roboto, Arial, sans-serif;
-            font-size: 14px;
-            font-weight: 500;
-            box-shadow: 0 1px 2px 0 rgba(60, 64, 67, .3), 0 1px 3.1px rgba(60, 64, 67, .15);
-            z-index: 10000;
-            transition: background-color 0.2s, box-shadow 0.2s;
-        }
-
-        .bug-report-button:hover {
-            background-color: #f8f9fa;
-            box-shadow: 0 1px 3px 0 rgba(60, 64, 67, .3), 0 4px 8px 3px rgba(60, 64, 67, .15);
-            color: #202124;
-        }
-
-        .bug-report-button svg {
-            fill: #5f6368;
-        }
-
-        .bug-report-button:hover svg {
-            fill: #ea4335;
-        }
-    </style>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Permanent+Marker&display=swap">
+    <link rel="stylesheet" href="{{ '/assets/css/bag.css' | relative_url }}">
     <script src="{{ '/assets/js/subpage.js' | relative_url }}" defer></script>
+    <script src="{{ '/assets/js/bag.js' | relative_url }}" defer></script>
 </head>
 
 <body>
-
-    <!-- Sélecteur de langue en boutons JS -->
-    <div class="lang-switch">
-        <button type="button" class="lang-btn active" data-lang="fr">FR 🇫🇷</button>
-        <button type="button" class="lang-btn" data-lang="en">EN 🇬🇧</button>
-        <button type="button" class="lang-btn" data-lang="es">ES 🇪🇸</button>
-    </div>
-
-    <div class="back-link-sidebar">
+    <nav class="bag-nav">
         <a href="{{ '/' | relative_url }}" id="back-link">← Retour à la carte</a>
-    </div>
-
-    <h1 class="title">{{ page.title }}</h1>
-
-    <div class="backpack-wrapper" style="--total: {{ page.items.size }};">
-
-        <div class="line-container">
-            {% for item in page.items %}
-            <div class="css-line" style="--i: {{ forloop.index0 }};"></div>
-            {% endfor %}
+        <div class="bag-langs">
+            <button type="button" class="lang-btn" data-lang="fr">FR 🇫🇷</button>
+            <button type="button" class="lang-btn" data-lang="en">EN 🇬🇧</button>
+            <button type="button" class="lang-btn" data-lang="es">ES 🇪🇸</button>
         </div>
-        <img src="/roroad-trip/assets/images/valise/sac-rando.png" class="central-bag" alt="">
+    </nav>
+
+    <header class="bag-header">
+        <h1 class="bag-title">
+            {%- for title in page.titles -%}<span class="lang-{{ title[0] }}">{{ title[1] }}</span>{%- endfor -%}
+        </h1>
+        <div class="bag-filters" id="bag-filters"></div>
+    </header>
+
+    <main class="bag-stage" id="bag-stage">
+        <button type="button" class="bag-center" id="bag-center">
+            <img src="{{ '/assets/thumbs/valise/sac-rando.png.webp' | relative_url }}" alt="">
+            <span class="bag-hint" id="bag-hint" aria-hidden="true"></span>
+        </button>
 
         {% for item in page.items %}
-        <div class="gear-node" tabindex="0" style="--i: {{ forloop.index0 }};">
-            <img src="{{ item.img }}" alt="{{ item.name.fr | default: item.name }}">
-            <div class="info-card">
-                <strong class="item-name" data-fr="{{ item.name.fr | default: item.name | escape }}"
-                    data-en="{{ item.name.en | default: item.name | escape }}"
-                    data-es="{{ item.name.es | default: item.name | escape }}">
-                    {{ item.name.fr | default: item.name }}
-                </strong>
-                <br>
-                <span class="item-desc" data-fr="{{ item.desc.fr | default: item.desc | escape }}"
-                    data-en="{{ item.desc.en | default: item.desc | escape }}"
-                    data-es="{{ item.desc.es | default: item.desc | escape }}">
-                    {{ item.desc.fr | default: item.desc }}
-                </span>
+        <button type="button" class="gear" data-index="{{ forloop.index0 }}" data-cat="{{ item.cat }}" style="--i: {{ forloop.index0 }};">
+            <img src="{{ item.img | replace: '/assets/images/', '/assets/thumbs/' }}.webp" alt="" draggable="false">
+            <span class="gear-name item-name" data-fr="{{ item.name.fr | escape }}" data-en="{{ item.name.en | escape }}" data-es="{{ item.name.es | escape }}">{{ item.name.fr }}</span>
+        </button>
+        {% endfor %}
+    </main>
+
+    <!-- Fiche d'un objet, façon étiquette de bagage -->
+    <dialog class="tag" id="tag" aria-labelledby="tag-name">
+        <div class="tag-card">
+            <button type="button" class="tag-close" id="tag-close">✕</button>
+            <div class="tag-photo">
+                <img id="tag-img" alt="">
+                <span class="tag-stamp" id="tag-stamp"></span>
+            </div>
+            <div class="tag-text">
+                <p class="tag-meta"><span id="tag-cat"></span><span id="tag-count"></span></p>
+                <h2 id="tag-name"></h2>
+                <p id="tag-desc"></p>
+                <div class="tag-nav">
+                    <button type="button" id="tag-prev">←</button>
+                    <button type="button" id="tag-next">→</button>
+                </div>
             </div>
         </div>
-        {% endfor %}
+    </dialog>
 
-    </div>
-
-    <a href="https://forms.gle/EgaQ7tgcw7v7PLp9A" target="_blank" class="bug-report-button" title="Signaler un bug">
-        <svg xmlns="http://www.w3.org/2000/svg" height="24" viewBox="0 -960 960 960" width="24" fill="currentColor">
-            <path
-                d="M480-80q-106 0-186-68.5T197-322l-77 77-57-56 87-87q-13-26-21.5-54.5T120-423h-80v-80h80q0-25 5-51.5t16-52.5l-95-94 57-57 101 101q41-55 101-89t128-40v-95h80v95q68 6 128 40t101 89l101-101 57 57-95 94q11 26 16 52.5t5 51.5h80v80h-80q0 28-8.5 56.5T836-332l87 87-57 56-77-77q-17 104-97 172.5T480-80Zm0-120q75 0 127.5-52.5T660-380v-100H300v100q0 75 52.5 127.5T480-200Zm-100-260h200v-120q0-42-29-71t-71-29q-42 0-71 29t-29 71v120Z" />
-        </svg>
-    </a>
+    <script type="application/json" id="bag-items">{{ page.items | jsonify | replace: '</', '<\/' }}</script>
 </body>
 
 </html>
